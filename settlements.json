@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-04T23:34:25+00:00",
- "scraped_count": 48,
+ "generated_at": "2026-12-05T08:30:51+00:00",
+ "scraped_count": 46,
  "items": [
-  {
-   "n": "Capital One Arena Concessions",
-   "d": "2026-12-04",
-   "p": "Check form",
-   "w": "Concessions class action. One tracker lists no proof required; the official site may not state it, so check the form.",
-   "c": true
-  },
-  {
-   "n": "Get new claim opportunities by email",
-   "d": "2026-12-04",
-   "p": "See site",
-   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
-   "u": "https://claimwatch.org/settlements/belcan-engineering-group-wage-disclosure-settlement",
-   "c": true
-  },
   {
    "n": "USC Arcadia Hospital",
    "d": "2026-12-07",
@@ -230,15 +215,15 @@
    "d": "2027-01-05",
    "p": "See site",
    "w": "The page states that MultiCare Health System settled a class action over spine surgeries performed by Dr. Jason Dreyer while under general anesthesia at Multicare Deaconess Hospital or Multicare Valley Hospital in Spokan",
-   "u": "https://claimwatch.org/settlements/seatgeek-ticket-fee-settlement-seatgeeknevadaclassaction",
+   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
    "c": true
   },
   {
    "n": "SeatGeek Ticket Fee",
-   "d": "2027-01-05",
+   "d": "2027-01-06",
    "p": "See site",
    "w": "The lawsuit alleged that SeatGeek did not disclose the total cost of electronic tickets to events in Nevada, including all fees, before the tickets were selected for purchase, in violation of Nevada's Ticket Reseller Law",
-   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/wilcac-life-insurance-termination-settlement",
    "c": true
   },
   {
@@ -277,22 +262,14 @@
    "d": "2027-01-12",
    "p": "See site",
    "w": "Costa Del Mar allegedly promised to repair sunglasses for a \"nominal fee\" but charged consumers more than a nominal fee to repair sunglasses damaged by accident, normal wear and tear, or misuse. The lawsuit claims this w",
-   "u": "https://claimwatch.org/settlements/expressvpn-auto-renewal-settlement",
-   "c": true
-  },
-  {
-   "n": "ExpressVPN Auto-Renewal",
-   "d": "2027-01-12",
-   "p": "See site",
-   "w": "The lawsuit alleges ExpressVPN’s autorenewal practices violated California consumer protection statutes. ExpressVPN denies any wrongdoing and says it has complied with all applicable laws. The court has not decided who i",
    "u": "https://claimwatch.org/settlements/compumedics-usa-data-breach-settlement",
    "c": true
   },
   {
-   "n": "Woodloch Data Incident",
+   "n": "ExpressVPN Auto-Renewal",
    "d": "2027-01-13",
    "p": "See site",
-   "w": "During the May 2024 targeted cyberattack on Woodloch's computer systems, certain files containing private information were accessed. The information may have included names, addresses, Social Security numbers, dates of b",
+   "w": "The lawsuit alleges ExpressVPN’s autorenewal practices violated California consumer protection statutes. ExpressVPN denies any wrongdoing and says it has complied with all applicable laws. The court has not decided who i",
    "u": "https://claimwatch.org/settlements/vega-v-trical-settlement",
    "c": true
   },
@@ -301,6 +278,14 @@
    "d": "2027-01-13",
    "p": "See site",
    "w": "The page does not describe what TriCal, Inc. allegedly did. It only states that a settlement has been reached in this class action and provides court and administrator contact information.",
+   "u": "https://claimwatch.org/settlements/woodloch-data-incident-settlement",
+   "c": true
+  },
+  {
+   "n": "Woodloch Data Incident",
+   "d": "2027-01-13",
+   "p": "See site",
+   "w": "During the May 2024 targeted cyberattack on Woodloch's computer systems, certain files containing private information were accessed. The information may have included names, addresses, Social Security numbers, dates of b",
    "u": "https://claimwatch.org/settlements/renkim-data-incident-settlement",
    "c": true
   },
@@ -321,14 +306,6 @@
    "c": true
   },
   {
-   "n": "Wilmar Oil & Fats (Stockton)",
-   "d": "2027-01-21",
-   "p": "See site",
-   "w": "The page does not describe the specific allegations. It shows a proposed class action settlement in the case Martinez et al v Wilmar Oil & Fats (Stockton) LLC et al in San Joaquin County Superior Court.",
-   "u": "https://claimwatch.org/settlements/marbrisa-hotel-fees-settlement",
-   "c": true
-  },
-  {
    "n": "Hilton Grand Vacations MarBrisa Fees",
    "d": "2027-01-21",
    "p": "See site",
@@ -343,6 +320,14 @@
    "w": "See ClaimDepot for who qualifies.",
    "u": "https://www.claimdepot.com/no-proof-class-action-settlements",
    "c": false
+  },
+  {
+   "n": "Wilmar Oil & Fats (Stockton)",
+   "d": "2027-01-22",
+   "p": "See site",
+   "w": "The page does not describe the specific allegations. It shows a proposed class action settlement in the case Martinez et al v Wilmar Oil & Fats (Stockton) LLC et al in San Joaquin County Superior Court.",
+   "u": "https://claimwatch.org/settlements/7tabz-failure-to-disclose-settlement",
+   "c": true
   },
   {
    "n": "7Tabz 7-OH Product Failure-to-Disclose",
@@ -365,7 +350,7 @@
    "d": "2027-01-27",
    "p": "See site",
    "w": "DCWP found that DoorDash did not pay some delivery workers for all work performed from April 22, 2022 to June 28, 2026, did not pay within seven calendar days of the end of a pay period during that period, and did not pa",
-   "u": "https://claimwatch.org/settlements/academy-mortgage-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/pediatric-otolaryngology-head-neck-surgery-associates-data-breach-settlement",
    "c": true
   },
   {
@@ -373,14 +358,6 @@
    "d": "2027-01-29",
    "p": "See site",
    "w": "In October 2024, a criminal third party gained unauthorized access to Lakeside Pediatric's network. Files potentially accessed contained private information including names, dates of birth, driver's license or state ID n",
-   "u": "https://claimwatch.org/settlements/no-ordinary-moments-class-action-settlement",
-   "c": true
-  },
-  {
-   "n": "No Ordinary Moments",
-   "d": "2027-01-29",
-   "p": "See site",
-   "w": "The page does not describe the underlying allegations. It is the official settlement administration page for the class action settlement in Rodgers v. No Ordinary Moments Inc. The settlement notice, settlement agreement,",
    "u": "https://claimwatch.org/settlements/meta-new-mexico-privacy-penalty",
    "c": true
   },
@@ -394,9 +371,17 @@
   },
   {
    "n": "RealPage Rental Software Antitrust",
-   "d": "2027-02-01",
+   "d": "2027-01-29",
    "p": "See site",
    "w": "Plaintiffs alleged that RealPage and certain property management companies violated federal and state antitrust laws by conspiring to fix and inflate the price of multifamily rental housing across the United States and i",
+   "u": "https://claimwatch.org/settlements/no-ordinary-moments-class-action-settlement",
+   "c": true
+  },
+  {
+   "n": "No Ordinary Moments",
+   "d": "2027-02-01",
+   "p": "See site",
+   "w": "The page does not describe the underlying allegations. It is the official settlement administration page for the class action settlement in Rodgers v. No Ordinary Moments Inc. The settlement notice, settlement agreement,",
    "u": "https://claimwatch.org/settlements/johnson-controls-data-breach-settlement",
    "c": true
   },
