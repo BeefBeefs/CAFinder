@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T13:59:44+00:00",
- "scraped_count": 55,
+ "generated_at": "2026-12-06T22:58:31+00:00",
+ "scraped_count": 54,
  "items": [
   {
    "n": "Get new claim opportunities by email",
@@ -23,7 +23,15 @@
    "d": "2026-12-08",
    "p": "See site",
    "w": "The lawsuit alleged USC Arcadia Hospital used Meta Pixel and other tracking technologies on its public-facing website, potentially sharing visitor information. USC Arcadia Hospital denies any wrongdoing, including violat",
-   "u": "https://claimwatch.org/settlements/bakersfield-behavioral-healthcare-hospital-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/nc-adapthealth-settlement",
+   "c": true
+  },
+  {
+   "n": "NC AdaptHealth",
+   "d": "2026-12-08",
+   "p": "See site",
+   "w": "The lawsuit alleges AdaptHealth billed North Carolina consumers for medical equipment they did not receive, rejected, or returned, and sent collection letters suggesting possible legal action. AdaptHealth denies all wron",
+   "u": "https://claimwatch.org/settlements/frontier-communications-401-k-settlement",
    "c": true
   },
   {
@@ -31,7 +39,7 @@
    "d": "2026-12-08",
    "p": "See site",
    "w": "The lawsuit alleged that the Frontier Communications 401(k) Savings Plan became overly concentrated in Verizon stock, violating ERISA. The defendants deny all claims, and the settlement is not an admission of fault. A $1",
-   "u": "https://claimwatch.org/settlements/stv-wage-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/bakersfield-behavioral-healthcare-hospital-class-action-settlement",
    "c": true
   },
   {
@@ -39,14 +47,6 @@
    "d": "2026-12-09",
    "p": "Up to $250",
    "w": "Received junk faxes covered by the settlement. Listed by one tracker only.",
-   "c": true
-  },
-  {
-   "n": "NC AdaptHealth",
-   "d": "2026-12-10",
-   "p": "See site",
-   "w": "The lawsuit alleges AdaptHealth billed North Carolina consumers for medical equipment they did not receive, rejected, or returned, and sent collection letters suggesting possible legal action. AdaptHealth denies all wron",
-   "u": "https://claimwatch.org/settlements/mclean-data-breach-settlement",
    "c": true
   },
   {
@@ -95,11 +95,11 @@
    "w": "Used insurance to pay for at least one prescription at a Kroger-owned pharmacy between Dec 9, 2018 and Aug 23, 2026."
   },
   {
-   "n": "Hospital Español Auxilio Mutuo Data Incident",
+   "n": "Prime Healthcare Pixel",
    "d": "2026-12-21",
    "p": "See site",
-   "w": "A data incident occurred on or around September 2023 in which cybercriminals may have accessed current and former patients' personally identifiable information and protected health information. Plaintiffs allege negligen",
-   "u": "https://claimwatch.org/settlements/benworth-capital-partners-data-breach-settlement",
+   "w": "The lawsuit claims Prime Healthcare used third-party tracking pixels on its websites, which may have shared patients' personal information without consent and violated state and federal privacy laws. Prime Healthcare den",
+   "u": "https://claimwatch.org/settlements/curious-cardinals-class-action-settlement",
    "c": true
   },
   {
@@ -115,15 +115,15 @@
    "d": "2026-12-21",
    "p": "See site",
    "w": "ConnectAmerica.com, LLC was accused of violating the Telephone Consumer Protection Act by placing calls to cellular telephones using an artificial or prerecorded voice without prior consent. The proposed settlement requi",
-   "u": "https://claimwatch.org/settlements/vera-whole-health-job-application-wage-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/hospital-espa-ol-auxilio-mutuo-data-incident-settlement",
    "c": true
   },
   {
-   "n": "Prime Healthcare Pixel",
+   "n": "Hospital Español Auxilio Mutuo Data Incident",
    "d": "2026-12-21",
    "p": "See site",
-   "w": "The lawsuit claims Prime Healthcare used third-party tracking pixels on its websites, which may have shared patients' personal information without consent and violated state and federal privacy laws. Prime Healthcare den",
-   "u": "https://claimwatch.org/settlements/ecsi-data-breach-settlement",
+   "w": "A data incident occurred on or around September 2023 in which cybercriminals may have accessed current and former patients' personally identifiable information and protected health information. Plaintiffs allege negligen",
+   "u": "https://claimwatch.org/settlements/vera-whole-health-job-application-wage-disclosure-settlement",
    "c": true
   },
   {
@@ -149,10 +149,10 @@
    "c": true
   },
   {
-   "n": "Missouri Delta Medical Center",
+   "n": "Mixbook Deceptive Advertising",
    "d": "2026-12-28",
    "p": "See site",
-   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
+   "w": "The lawsuit alleged that Interactive Memories, Inc. d/b/a Mixbook deceptively advertised various discounts on mixbook.com. The parties disagree on whether the claims would have succeeded at trial, and Mixbook denies any ",
    "u": "https://claimwatch.org/settlements/howard-and-co-data-incident-settlement",
    "c": true
   },
@@ -161,15 +161,23 @@
    "d": "2026-12-28",
    "p": "See site",
    "w": "In September 2024, Howard and Co.'s computer systems were affected by a cyberattack. Files containing private information, including names, Social Security numbers, financial account information, payment card information",
-   "u": "https://claimwatch.org/settlements/mixbook-discount-advertising-settlement",
+   "u": "https://claimwatch.org/settlements/missouri-delta-medical-center-settlement",
    "c": true
   },
   {
-   "n": "Mixbook Deceptive Advertising",
+   "n": "Missouri Delta Medical Center",
    "d": "2026-12-28",
    "p": "See site",
-   "w": "The lawsuit alleged that Interactive Memories, Inc. d/b/a Mixbook deceptively advertised various discounts on mixbook.com. The parties disagree on whether the claims would have succeeded at trial, and Mixbook denies any ",
+   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
    "u": "https://claimwatch.org/settlements/wcay-class-action-settlement",
+   "c": true
+  },
+  {
+   "n": "WCAY",
+   "d": "2026-12-28",
+   "p": "See site",
+   "w": "The page does not describe what the defendant allegedly did or why the settlement was reached. It only provides settlement administration details for the class action case Blow v WCAY, Inc., et al.",
+   "u": "https://claimwatch.org/settlements/grayback-forestry-data-breach-settlement",
    "c": true
   },
   {
@@ -178,14 +186,6 @@
    "p": "Equal share of fund",
    "w": "Used a GoodRx website, app or service (including GoodRx Gold, HeyDoctor or GoodRx Care) before April 20, 2024.",
    "u": "https://openclassactions.com/settlements/privacy/goodrx-privacy-class-action-settlement.php"
-  },
-  {
-   "n": "WCAY",
-   "d": "2026-12-29",
-   "p": "See site",
-   "w": "The page does not describe what the defendant allegedly did or why the settlement was reached. It only provides settlement administration details for the class action case Blow v WCAY, Inc., et al.",
-   "u": "https://claimwatch.org/settlements/goodrx-data-privacy-settlement",
-   "c": true
   },
   {
    "n": "GoodRx Data Privacy",
@@ -437,14 +437,6 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
-   "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
-   "c": true
-  },
-  {
-   "n": "SportsEdTV Video Privacy",
-   "d": "2027-02-08",
-   "p": "See site",
-   "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
    "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
    "c": true
   },
@@ -456,10 +448,10 @@
    "u": "https://openclassactions.com/settlements/burke-visa-mastercard-atm-fees-settlement.php"
   },
   {
-   "n": "Bigelow Tea Made in USA",
+   "n": "SportsEdTV Video Privacy",
    "d": "2027-02-11",
    "p": "See site",
-   "w": "The lawsuit alleges that R.C. Bigelow falsely and deceptively advertised certain tea products as 'Manufactured in the USA.' Bigelow denies the allegations. The parties agreed to settle to avoid the uncertainties and expe",
+   "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
    "u": "https://claimwatch.org/settlements/covenant-health-data-security-settlement",
    "c": true
   },
@@ -468,7 +460,7 @@
    "d": "2027-02-16",
    "p": "See site",
    "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
-   "u": "https://claimwatch.org/settlements/asas-group-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
    "c": true
   },
   {
