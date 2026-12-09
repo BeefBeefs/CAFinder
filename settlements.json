@@ -1,31 +1,7 @@
 {
- "generated_at": "2026-12-08T16:00:10+00:00",
- "scraped_count": 55,
+ "generated_at": "2026-12-09T02:11:09+00:00",
+ "scraped_count": 53,
  "items": [
-  {
-   "n": "Get new claim opportunities by email",
-   "d": "2026-12-08",
-   "p": "See site",
-   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
-   "u": "https://claimwatch.org/settlements/stv-wage-disclosure-settlement",
-   "c": true
-  },
-  {
-   "n": "NC AdaptHealth",
-   "d": "2026-12-08",
-   "p": "See site",
-   "w": "The lawsuit alleges AdaptHealth billed North Carolina consumers for medical equipment they did not receive, rejected, or returned, and sent collection letters suggesting possible legal action. AdaptHealth denies all wron",
-   "u": "https://claimwatch.org/settlements/bakersfield-behavioral-healthcare-hospital-class-action-settlement",
-   "c": true
-  },
-  {
-   "n": "Bakersfield Behavioral Healthcare Hospital",
-   "d": "2026-12-08",
-   "p": "See site",
-   "w": "The page does not describe the alleged wrongdoing or why the defendant is paying. It simply provides notice of a class action settlement.",
-   "u": "https://claimwatch.org/settlements/frontier-communications-401-k-settlement",
-   "c": true
-  },
   {
    "n": "Indegene Junk Fax",
    "d": "2026-12-09",
@@ -532,6 +508,14 @@
    "w": "Colibri Group allegedly used tracking pixels on websites operated by its affiliated companies—elitelearning.com, homeceuconnection.com, colibrirealestate.com, mckissock.com, and fhea.com—to disclose customers' prerecorde",
    "u": "https://claimwatch.org/settlements/meridian-security-insurance-structural-loss-claims-settlement",
    "c": true
+  },
+  {
+   "n": "Bigelow Tea $2.5 Million New York “Manufactured in the USA”",
+   "d": "2027-03-29",
+   "p": "$0.50 a box",
+   "w": "The settlement class is all natural persons who bought at least one 18- or 20-count box of a covered Bigelow tea, labeled “Manufactured in the USA 100% American Family Owned,” at a retail store in New York State from Feb",
+   "u": "https://openclassactions.com/settlements/false-advertising/bigelow-tea-new-york-made-in-usa-class-action-settlement.php",
+   "c": false
   },
   {
    "n": "Meridian Security Insurance Structural Loss Claims",
