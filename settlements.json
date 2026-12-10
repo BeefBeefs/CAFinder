@@ -1,14 +1,7 @@
 {
- "generated_at": "2026-12-09T18:31:29+00:00",
- "scraped_count": 50,
+ "generated_at": "2026-12-10T09:05:17+00:00",
+ "scraped_count": 48,
  "items": [
-  {
-   "n": "Indegene Junk Fax",
-   "d": "2026-12-09",
-   "p": "Up to $250",
-   "w": "Received junk faxes covered by the settlement. Listed by one tracker only.",
-   "c": true
-  },
   {
    "n": "Get new claim opportunities by email",
    "d": "2026-12-10",
@@ -381,14 +374,6 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
-   "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
-   "c": true
-  },
-  {
-   "n": "SportsEdTV Video Privacy",
-   "d": "2027-02-08",
-   "p": "See site",
-   "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
    "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
    "c": true
   },
@@ -400,10 +385,10 @@
    "u": "https://openclassactions.com/settlements/burke-visa-mastercard-atm-fees-settlement.php"
   },
   {
-   "n": "Bigelow Tea California",
+   "n": "SportsEdTV Video Privacy",
    "d": "2027-02-11",
    "p": "See site",
-   "w": "R.C. Bigelow allegedly falsely and deceptively advertised certain tea products as Manufactured in the USA. Bigelow denies the allegations. The parties agreed to settle to avoid the uncertainties and expense of further li",
+   "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
    "u": "https://claimwatch.org/settlements/covenant-health-data-security-settlement",
    "c": true
   },
