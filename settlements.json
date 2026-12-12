@@ -1,12 +1,28 @@
 {
- "generated_at": "2026-12-12T01:57:03+00:00",
- "scraped_count": 50,
+ "generated_at": "2026-12-12T20:13:27+00:00",
+ "scraped_count": 55,
  "items": [
+  {
+   "n": "Get new claim opportunities by email",
+   "d": "2026-12-14",
+   "p": "See site",
+   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
+   "u": "https://claimwatch.org/settlements/it-s-just-us-class-action-settlement",
+   "c": true
+  },
   {
    "n": "It's Just Us",
    "d": "2026-12-15",
    "p": "See site",
    "w": "The page announces a class action settlement but does not describe the specific allegations against It's Just Us, LLC. The settlement agreement and preliminary approval order are available as documents.",
+   "u": "https://claimwatch.org/settlements/simplilearn-data-privacy-settlement",
+   "c": true
+  },
+  {
+   "n": "Simplilearn Data Privacy",
+   "d": "2026-12-15",
+   "p": "See site",
+   "w": "This is a data privacy class action settlement involving the Simplilearn platform. The page does not describe the specific allegations or wrongdoing. Eligible users who accessed or used the platform during the class peri",
    "u": "https://claimwatch.org/settlements/kimco-staffing-data-breach-settlement",
    "c": true
   },
@@ -40,11 +56,11 @@
    "w": "Used insurance to pay for at least one prescription at a Kroger-owned pharmacy between Dec 9, 2018 and Aug 23, 2026."
   },
   {
-   "n": "Curious Cardinals",
+   "n": "ConnectAmerica TCPA",
    "d": "2026-12-21",
    "p": "See site",
-   "w": "The page does not state what the defendant allegedly did or why it is paying.",
-   "u": "https://claimwatch.org/settlements/etairos-health-data-incident-settlement",
+   "w": "ConnectAmerica.com, LLC was accused of violating the Telephone Consumer Protection Act by placing calls to cellular telephones using an artificial or prerecorded voice without prior consent. The proposed settlement requi",
+   "u": "https://claimwatch.org/settlements/ecsi-data-breach-settlement",
    "c": true
   },
   {
@@ -52,46 +68,30 @@
    "d": "2026-12-21",
    "p": "See site",
    "w": "The lawsuit claims Prime Healthcare used third-party tracking pixels on its websites, which may have shared patients' personal information without consent and violated state and federal privacy laws. Prime Healthcare den",
-   "u": "https://claimwatch.org/settlements/connectamerica-tcpa-settlement",
+   "u": "https://claimwatch.org/settlements/benworth-capital-partners-data-breach-settlement",
    "c": true
   },
   {
-   "n": "ConnectAmerica TCPA",
+   "n": "Curious Cardinals",
    "d": "2026-12-21",
    "p": "See site",
-   "w": "ConnectAmerica.com, LLC was accused of violating the Telephone Consumer Protection Act by placing calls to cellular telephones using an artificial or prerecorded voice without prior consent. The proposed settlement requi",
-   "u": "https://claimwatch.org/settlements/american-renal-management-data-breach-settlement",
+   "w": "The page does not state what the defendant allegedly did or why it is paying.",
+   "u": "https://claimwatch.org/settlements/hospital-espa-ol-auxilio-mutuo-data-incident-settlement",
    "c": true
   },
   {
-   "n": "Benworth Capital Partners Data Incident",
+   "n": "Hospital Español Auxilio Mutuo Data Incident",
    "d": "2026-12-21",
-   "p": "$50",
-   "w": "Benworth Capital Partners sent you a notice that your private information may have been impacted in its May 2025 data incident. Case: Amanda Arreola, et al. v. Benworth Capital Partners LLC, Broward County, Florida. No p",
-   "u": "https://benworthdatasettlement.com/",
-   "c": false
+   "p": "See site",
+   "w": "A data incident occurred on or around September 2023 in which cybercriminals may have accessed current and former patients' personally identifiable information and protected health information. Plaintiffs allege negligen",
+   "u": "https://claimwatch.org/settlements/vera-whole-health-job-application-wage-disclosure-settlement",
+   "c": true
   },
   {
    "n": "Knott's Berry Farm & Great America",
    "d": "2026-12-22",
    "p": "$8 credit automatically, or cash up to $10 without proof",
    "w": "Doing nothing gets the credit; file a claim if you want cash instead.",
-   "c": true
-  },
-  {
-   "n": "Hospital Español Auxilio Mutuo Data Incident",
-   "d": "2026-12-22",
-   "p": "See site",
-   "w": "A data incident occurred on or around September 2023 in which cybercriminals may have accessed current and former patients' personally identifiable information and protected health information. Plaintiffs allege negligen",
-   "u": "https://claimwatch.org/settlements/trc-staffing-services-data-breach-settlement",
-   "c": true
-  },
-  {
-   "n": "Cedar Fair Ticket Processing Fees",
-   "d": "2026-12-24",
-   "p": "See site",
-   "w": "The lawsuit alleged that Cedar Fair and Six Flags charged processing fees for online purchases of non-season tickets to Knott's Berry Farm, Knott's Soak City, and California's Great America. The plaintiff sought reimburs",
-   "u": "https://claimwatch.org/settlements/cbiz-data-breach-settlement",
    "c": true
   },
   {
@@ -102,19 +102,11 @@
    "c": true
   },
   {
-   "n": "Mixbook Discount Advertising",
-   "d": "2026-12-28",
-   "p": "See site",
-   "w": "The lawsuit alleges that Mixbook deceptively advertised discounts on its products on mixbook.com. The settlement provides $12 awards to eligible consumers. Defendant denies liability and wrongdoing.",
-   "u": "https://claimwatch.org/settlements/howard-and-co-data-incident-settlement",
-   "c": true
-  },
-  {
    "n": "Howard and Co. Data Incident",
    "d": "2026-12-28",
    "p": "See site",
    "w": "In September 2024, Howard and Co.'s computer systems were affected by a cyberattack. Files containing private information, including names, Social Security numbers, financial account information, payment card information",
-   "u": "https://claimwatch.org/settlements/wcay-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/equifax-credit-report-settlement",
    "c": true
   },
   {
@@ -122,14 +114,6 @@
    "d": "2026-12-28",
    "p": "See site",
    "w": "The page does not describe what the defendant allegedly did or why the settlement was reached. It only provides settlement administration details for the class action case Blow v WCAY, Inc., et al.",
-   "u": "https://claimwatch.org/settlements/missouri-delta-medical-center-settlement",
-   "c": true
-  },
-  {
-   "n": "Missouri Delta Medical Center",
-   "d": "2026-12-28",
-   "p": "See site",
-   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
    "u": "https://claimwatch.org/settlements/grayback-forestry-data-breach-settlement",
    "c": true
   },
@@ -139,6 +123,22 @@
    "p": "Equal share of fund",
    "w": "Used a GoodRx website, app or service (including GoodRx Gold, HeyDoctor or GoodRx Care) before April 20, 2024.",
    "u": "https://openclassactions.com/settlements/privacy/goodrx-privacy-class-action-settlement.php"
+  },
+  {
+   "n": "Missouri Delta Medical Center",
+   "d": "2026-12-29",
+   "p": "See site",
+   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
+   "u": "https://claimwatch.org/settlements/goodrx-data-privacy-settlement",
+   "c": true
+  },
+  {
+   "n": "GoodRx Data Privacy",
+   "d": "2026-12-30",
+   "p": "See site",
+   "w": "This page describes a data privacy class action settlement involving GoodRx. It does not provide details about the alleged conduct or wrongdoing. Eligible users may file claims for compensation.",
+   "u": "https://claimwatch.org/settlements/mariner-finance-restitution-settlement",
+   "c": true
   },
   {
    "n": "Roseland Community Hospital Data Incident",
@@ -211,10 +211,10 @@
    "u": "https://openclassactions.com/settlements/costa-del-mar-florida-sunglasses-class-action-settlement.php"
   },
   {
-   "n": "Costa Del Mar Sunglasses Nominal Fee",
+   "n": "Costa Sunglasses Nominal Fee",
    "d": "2027-01-12",
    "p": "See site",
-   "w": "Costa Del Mar allegedly promised to repair sunglasses for a 'nominal fee,' but charged consumers more than a nominal fee to repair sunglasses damaged by accident, normal wear and tear, or misuse. The lawsuit claims this ",
+   "w": "Costa Del Mar allegedly promised to repair sunglasses for a nominal fee but charged consumers more than a nominal fee to repair sunglasses damaged by accident, normal wear and tear, or misuse. The lawsuit claims this was",
    "u": "https://claimwatch.org/settlements/expressvpn-auto-renewal-settlement",
    "c": true
   },
@@ -254,16 +254,16 @@
    "n": "Retina Consultants of America Web Tracking",
    "d": "2027-01-17",
    "p": "See site",
-   "w": "The Retina Entities allegedly used Meta Pixel, Google Analytics, Google Tag Manager, and other web tracking technologies on their websites and patient portals to transmit personally identifiable information and protected",
+   "w": "The lawsuit alleges that between October 24, 2019 and October 31, 2025, the Retina Entities used Meta Pixel, Google Analytics, Google Tag Manager, and other web tracking technologies on their websites and patient portals",
    "u": "https://claimwatch.org/settlements/case-foods-inc-data-breach-settlement",
    "c": true
   },
   {
    "n": "Northwest Ambulance",
-   "d": "2027-01-20",
+   "d": "2027-01-19",
    "p": "See site",
    "w": "The page does not describe what the defendant allegedly did or why the settlement is being paid.",
-   "u": "https://claimwatch.org/settlements/perez-v-unique-on-the-go-corp-settlement",
+   "u": "https://claimwatch.org/settlements/picis-clinical-solutions-data-breach-settlement",
    "c": true
   },
   {
@@ -279,7 +279,7 @@
    "d": "2027-01-21",
    "p": "See site",
    "w": "The page does not describe the specific allegations. It shows a proposed class action settlement in the case Martinez et al v Wilmar Oil & Fats (Stockton) LLC et al in San Joaquin County Superior Court.",
-   "u": "https://claimwatch.org/settlements/warrior-met-coal-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/columbia-university-data-breach-settlement",
    "c": true
   },
   {
@@ -292,25 +292,33 @@
   },
   {
    "n": "Upgrade Website Tracking",
-   "d": "2027-01-25",
+   "d": "2027-01-22",
    "p": "See site",
    "w": "The lawsuit alleges that Upgrade used tracking technologies on its mobile application or websites without consent, violating state and federal law. Upgrade denies any wrongdoing but agreed to the settlement to avoid the ",
-   "u": "https://claimwatch.org/settlements/gateway-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/7tabz-failure-to-disclose-settlement",
+   "c": true
+  },
+  {
+   "n": "7Tabz",
+   "d": "2027-01-25",
+   "p": "See site",
+   "w": "The lawsuit claims that 7Tabz sold products containing 7-hydroxymitragynine or mitragynine pseudoindoxyl without disclosing the risks of addiction, dependence, and withdrawal. 7Tabz denies any wrongdoing, and no court ha",
+   "u": "https://claimwatch.org/settlements/disa-global-solutions-data-breach-settlement",
    "c": true
   },
   {
    "n": "Gateway Data Incident",
-   "d": "2027-01-25",
+   "d": "2027-01-27",
    "p": "See site",
    "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
-   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
+   "u": "https://claimwatch.org/settlements/pediatric-otolaryngology-head-neck-surgery-associates-data-breach-settlement",
    "c": true
   },
   {
    "n": "NYC DoorDash Delivery Worker",
    "d": "2027-01-28",
    "p": "See site",
-   "w": "The NYC Department of Consumer and Worker Protection found that DoorDash did not pay some delivery workers for all work performed and did not pay some workers within seven calendar days of the end of a pay period for wor",
+   "w": "DCWP found that DoorDash did not pay some workers for all work performed from April 22, 2022 to June 28, 2026, did not pay some workers within seven calendar days of the end of a pay period during that same period, and d",
    "u": "https://claimwatch.org/settlements/lakeside-pediatric-data-incident-settlement",
    "c": true
   },
@@ -319,22 +327,30 @@
    "d": "2027-01-29",
    "p": "See site",
    "w": "In October 2024, a criminal third party gained unauthorized access to Lakeside Pediatric's network. Files potentially accessed contained private information including names, dates of birth, driver's license or state ID n",
-   "u": "https://claimwatch.org/settlements/no-ordinary-moments-class-action-settlement",
-   "c": true
-  },
-  {
-   "n": "No Ordinary Moments",
-   "d": "2027-01-29",
-   "p": "See site",
-   "w": "The page does not describe the underlying allegations. It is the official settlement administration page for the class action settlement in Rodgers v. No Ordinary Moments Inc. The settlement notice, settlement agreement,",
    "u": "https://claimwatch.org/settlements/meta-new-mexico-privacy-penalty",
    "c": true
   },
   {
    "n": "Los Angeles Education Corps Class Action and PAGA",
-   "d": "2027-02-01",
+   "d": "2027-01-29",
    "p": "See site",
    "w": "The page announces a class action and Private Attorneys General Act (PAGA) settlement involving Los Angeles Education Corps. It does not describe the specific allegations or why the defendant is paying. The settlement is",
+   "u": "https://claimwatch.org/settlements/realpage-rental-software-antitrust-settlement",
+   "c": true
+  },
+  {
+   "n": "RealPage Rental Software Antitrust",
+   "d": "2027-01-29",
+   "p": "See site",
+   "w": "Plaintiffs alleged that RealPage and certain landlords/property managers used RealPage's revenue management software (LRO, YieldStar, and AIRM) to share confidential rental pricing data and coordinate rent prices, artifi",
+   "u": "https://claimwatch.org/settlements/no-ordinary-moments-class-action-settlement",
+   "c": true
+  },
+  {
+   "n": "No Ordinary Moments",
+   "d": "2027-02-01",
+   "p": "See site",
+   "w": "The page does not describe the underlying allegations. It is the official settlement administration page for the class action settlement in Rodgers v. No Ordinary Moments Inc. The settlement notice, settlement agreement,",
    "u": "https://claimwatch.org/settlements/spokeo-teaser-profile-class-action-settlement",
    "c": true
   },
@@ -348,25 +364,17 @@
   },
   {
    "n": "VNA of Texas Data Incident",
-   "d": "2027-02-03",
+   "d": "2027-02-01",
    "p": "See site",
    "w": "VNA of Texas experienced a data incident on or around July 17, 2025. A proposed class action settlement has been reached to resolve legal claims arising from that incident. If the Court grants final approval, eligible cl",
-   "u": "https://claimwatch.org/settlements/quatrro-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/johnson-controls-data-breach-settlement",
    "c": true
   },
   {
    "n": "Quatrro Data Incident",
-   "d": "2027-02-04",
-   "p": "See site",
-   "w": "A targeted cyberattack on Quatrro's computer systems occurred in November 2025. Files containing private information such as full name, health insurance policy number, and Social Security number may have been accessed. Q",
-   "u": "https://claimwatch.org/settlements/winix-air-purifier-settlement",
-   "c": true
-  },
-  {
-   "n": "Winix Air Purifier",
    "d": "2027-02-06",
    "p": "See site",
-   "w": "Winix America, Inc. was accused of making certain 'True HEPA' and/or 'HEPA' claims about its branded air purifiers and replacement filters. Winix denies all allegations and any wrongdoing. The parties agreed to settle to",
+   "w": "A targeted cyberattack on Quatrro's computer systems occurred in November 2025. Files containing private information such as full name, health insurance policy number, and Social Security number may have been accessed. Q",
    "u": "https://claimwatch.org/settlements/enersain-beltran-v-the-roof-masters-inc-settlement",
    "c": true
   },
@@ -382,6 +390,14 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
+   "u": "https://claimwatch.org/settlements/designed-receivable-solutions-data-incident-settlement",
+   "c": true
+  },
+  {
+   "n": "Designed Receivable Solutions Data Incident",
+   "d": "2027-02-08",
+   "p": "See site",
+   "w": "Designed Receivable Solutions detected suspicious activity on its network on or around January 22, 2024, and personal information may have been accessible. A $1.2 million settlement will provide cash payments and credit ",
    "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
    "c": true
   },
@@ -401,10 +417,10 @@
    "u": "https://openclassactions.com/settlements/burke-visa-mastercard-atm-fees-settlement.php"
   },
   {
-   "n": "Designed Receivable Solutions Data Incident",
+   "n": "Bigelow Tea Made in USA",
    "d": "2027-02-11",
    "p": "See site",
-   "w": "Designed Receivable Solutions detected suspicious activity on its network on or around January 22, 2024, and personal information may have been accessible. A $1.2 million settlement will provide cash payments and credit ",
+   "w": "The lawsuit alleges that R.C. Bigelow, Inc. falsely and deceptively advertised certain Bigelow tea products as manufactured in the USA. Bigelow denies the allegations. The parties agreed to settle the lawsuit to avoid th",
    "u": "https://claimwatch.org/settlements/covenant-health-data-security-settlement",
    "c": true
   },
@@ -413,7 +429,15 @@
    "d": "2027-02-16",
    "p": "See site",
    "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
-   "u": "https://claimwatch.org/settlements/heritage-holdings-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/asas-group-class-action-settlement",
+   "c": true
+  },
+  {
+   "n": "ASAS Group",
+   "d": "2027-02-16",
+   "p": "See site",
+   "w": "The page does not state what the defendant allegedly did or why the settlement is being paid.",
+   "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
    "c": true
   },
   {
@@ -425,14 +449,6 @@
    "c": false
   },
   {
-   "n": "ASAS Group",
-   "d": "2027-02-17",
-   "p": "See site",
-   "w": "The page does not state what the defendant allegedly did or why the settlement is being paid.",
-   "u": "https://claimwatch.org/settlements/first-general-bank-class-action-settlement",
-   "c": true
-  },
-  {
    "n": "First General Bank",
    "d": "2027-02-18",
    "p": "See site",
@@ -442,18 +458,18 @@
   },
   {
    "n": "OS Restaurant Services",
-   "d": "2027-02-19",
+   "d": "2027-02-20",
    "p": "See site",
    "w": "OS Restaurant Services, LLC and other defendants are involved in a class and representative action. The page does not summarize the specific allegations or why they are paying. A settlement has been preliminarily approve",
-   "u": "https://claimwatch.org/settlements/vanilla-prepaid-gift-cards-california-settlement",
+   "u": "https://claimwatch.org/settlements/aramark-uniform-career-apparel-class-action-settlement",
    "c": true
   },
   {
-   "n": "Vanilla Prepaid Gift Cards (California)",
-   "d": "2027-02-20",
+   "n": "Aramark Uniform & Career Apparel",
+   "d": "2027-02-22",
    "p": "See site",
-   "w": "The page states this is a class action settlement involving non-reloadable Vanilla Prepaid Gift Cards purchased or received in California, but it does not describe the alleged wrongdoing.",
-   "u": "https://claimwatch.org/settlements/aramark-uniform-career-apparel-class-action-settlement",
+   "w": "The page does not state what the defendant allegedly did.",
+   "u": "https://claimwatch.org/settlements/little-rock-management-class-action-settlement",
    "c": true
   },
   {
@@ -463,10 +479,10 @@
    "w": "Bought K9 Advantix II or Advantage II since 2016 at Chewy, Petco, PetSmart, PetMed Express or Petsense."
   },
   {
-   "n": "Aramark Uniform & Career Apparel",
+   "n": "Little Rock Management",
    "d": "2027-02-26",
    "p": "See site",
-   "w": "The page does not state what the defendant allegedly did.",
+   "w": "The settlement administrator's page does not describe the underlying allegations against Little Rock Management, Inc. or why the settlement is being paid.",
    "u": "https://claimwatch.org/settlements/shellpoint-mortgage-servicing-interest-payments-settlement",
    "c": true
   },
@@ -477,6 +493,14 @@
    "w": "The lawsuit alleged that Shellpoint Mortgage Servicing and GMFS held insurance settlement proceeds of $25,000 or more for more than 30 days without paying interest as required. The settlement resolves those claims.",
    "u": "https://claimwatch.org/settlements/generic-drugs-price-fixing-settlements",
    "c": true
+  },
+  {
+   "n": "Tofurky $4.6M Protein",
+   "d": "2027-03-12",
+   "p": "$1 per product",
+   "w": "The settlement class covers all people who bought any covered product in the United States, its territories, or at a U.S. military facility or exchange between January 1, 2020 and November 12, 2026, for personal, family ",
+   "u": "https://openclassactions.com/settlements/false-advertising/tofurky-protein-class-action-settlement.php",
+   "c": false
   },
   {
    "n": "Generic Drugs Price-Fixing",
@@ -511,6 +535,22 @@
    "c": true
   },
   {
+   "n": "Bigelow Tea New York",
+   "d": "2027-04-08",
+   "p": "See site",
+   "w": "The lawsuit alleges that R.C. Bigelow, Inc. falsely and deceptively advertised certain Bigelow tea products as Manufactured in the USA. Bigelow denies the allegations. The parties agreed to settle to avoid the uncertaint",
+   "u": "https://claimwatch.org/settlements/zf-trw-airbag-control-units-products-liability-settlement",
+   "c": true
+  },
+  {
+   "n": "Hyundai-Kia Airbag Control Unit",
+   "d": "2027-05-03",
+   "p": "See site",
+   "w": "The lawsuit alleges that certain Hyundai and Kia vehicles contain defective ZF-TRW airbag control units vulnerable to electrical overstress, which may cause airbags and other safety features to fail during a collision. T",
+   "u": "https://claimwatch.org/settlements/natera-testing-class-action-settlement",
+   "c": true
+  },
+  {
    "n": "Chi-Chi’s Malt Margarita $1.1 Million",
    "d": "2027-05-12",
    "p": "$4 + $1.25–$2.50 a bottle",
@@ -527,11 +567,11 @@
    "c": false
   },
   {
-   "n": "Bigelow Tea New York",
-   "d": "2028-01-11",
+   "n": "Natera Genetic Testing",
+   "d": "2027-11-12",
    "p": "See site",
-   "w": "The lawsuit alleges that R.C. Bigelow, Inc. falsely and deceptively advertised certain Bigelow tea products as Manufactured in the USA. Bigelow denies the allegations. The parties agreed to settle to avoid the uncertaint",
-   "u": "https://claimwatch.org/settlements/tbj-drywall-taping-settlement",
+   "w": "Natera allegedly billed patients more than the allowed amounts for noninvasive prenatal testing and genetic carrier screening. The lawsuit claims these charges were improper. The settlement provides compensation to eligi",
+   "u": "https://claimwatch.org/settlements/providence-homeowners-association-housing-choice-voucher-settlement",
    "c": true
   }
  ]
