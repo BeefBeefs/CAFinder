@@ -1,15 +1,7 @@
 {
- "generated_at": "2026-12-17T20:50:57+00:00",
+ "generated_at": "2026-12-18T05:58:14+00:00",
  "scraped_count": 57,
  "items": [
-  {
-   "n": "Get new claim opportunities by email",
-   "d": "2026-12-17",
-   "p": "See site",
-   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
-   "u": "https://claimwatch.org/settlements/brandt-equities-data-breach-settlement",
-   "c": true
-  },
   {
    "n": "Apple Intelligence / Siri ($250M)",
    "d": "2026-12-21",
@@ -271,15 +263,7 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit claims that 7Tabz sold products containing 7-hydroxymitragynine or mitragynine pseudoindoxyl without disclosing the risks of addiction, dependence, and withdrawal. 7Tabz denies any wrongdoing, and no court ha",
-   "u": "https://claimwatch.org/settlements/ceva-contract-logistics-pay-disclosure-settlement",
-   "c": true
-  },
-  {
-   "n": "Ceva Contract Logistics Pay Disclosure",
-   "d": "2027-01-25",
-   "p": "See site",
-   "w": "The lawsuit claims that Ceva Contract Logistics U.S., Inc., Ceva Freight, LLC, and Ceva International, Inc. failed to include pay scale or salary range and a general description of benefits in job postings for Washington",
-   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
+   "u": "https://claimwatch.org/settlements/discovery-xt-employer-llc-class-action-settlement",
    "c": true
   },
   {
@@ -295,7 +279,15 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
-   "u": "https://claimwatch.org/settlements/cornwell-quality-tools-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
+   "c": true
+  },
+  {
+   "n": "Ceva Contract Logistics Pay Disclosure",
+   "d": "2027-01-27",
+   "p": "See site",
+   "w": "The lawsuit claims that Ceva Contract Logistics U.S., Inc., Ceva Freight, LLC, and Ceva International, Inc. failed to include pay scale or salary range and a general description of benefits in job postings for Washington",
+   "u": "https://claimwatch.org/settlements/nyc-doordash-delivery-worker-settlement",
    "c": true
   },
   {
@@ -303,7 +295,7 @@
    "d": "2027-01-27",
    "p": "See site",
    "w": "The New York City Department of Consumer and Worker Protection found that DoorDash did not pay some NYC delivery workers for all work performed, did not pay some workers within seven days after the end of a pay period, a",
-   "u": "https://claimwatch.org/settlements/pediatric-otolaryngology-head-neck-surgery-associates-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/academy-mortgage-data-breach-settlement",
    "c": true
   },
   {
@@ -311,6 +303,14 @@
    "d": "2027-01-29",
    "p": "See site",
    "w": "In October 2024, a criminal third party gained unauthorized access to Lakeside Pediatric's network. Files potentially accessed contained private information including names, dates of birth, driver's license or state ID n",
+   "u": "https://claimwatch.org/settlements/valerio-v-los-angeles-education-corps-settlement",
+   "c": true
+  },
+  {
+   "n": "Los Angeles Education Corps Class Action and PAGA",
+   "d": "2027-01-29",
+   "p": "See site",
+   "w": "The page announces a class action and Private Attorneys General Act (PAGA) settlement involving Los Angeles Education Corps. It does not describe the specific allegations or why the defendant is paying. The settlement is",
    "u": "https://claimwatch.org/settlements/no-ordinary-moments-class-action-settlement",
    "c": true
   },
@@ -323,11 +323,11 @@
    "c": true
   },
   {
-   "n": "Los Angeles Education Corps Class Action and PAGA",
+   "n": "Spokeo Teaser Profile",
    "d": "2027-02-01",
    "p": "See site",
-   "w": "The page announces a class action and Private Attorneys General Act (PAGA) settlement involving Los Angeles Education Corps. It does not describe the specific allegations or why the defendant is paying. The settlement is",
-   "u": "https://claimwatch.org/settlements/bigfork-valley-hospital-data-breach-settlement",
+   "w": "Spokeo allegedly displayed individuals' names and addresses in teaser profiles on its website in response to user searches to prompt users to purchase Spokeo subscriptions. Plaintiffs claim this violated right of publici",
+   "u": "https://claimwatch.org/settlements/montana-resources-butte-water-settlement",
    "c": true
   },
   {
@@ -340,17 +340,9 @@
   },
   {
    "n": "VNA of Texas Data Incident",
-   "d": "2027-02-01",
-   "p": "See site",
-   "w": "VNA of Texas experienced a data incident on or around July 17, 2025. A proposed class action settlement has been reached to resolve legal claims arising from that incident. If the Court grants final approval, eligible cl",
-   "u": "https://claimwatch.org/settlements/spokeo-teaser-profile-class-action-settlement",
-   "c": true
-  },
-  {
-   "n": "Spokeo Teaser Profile",
    "d": "2027-02-02",
    "p": "See site",
-   "w": "Spokeo allegedly displayed individuals' names and addresses in teaser profiles on its website in response to user searches to prompt users to purchase Spokeo subscriptions. Plaintiffs claim this violated right of publici",
+   "w": "VNA of Texas experienced a data incident on or around July 17, 2025. A proposed class action settlement has been reached to resolve legal claims arising from that incident. If the Court grants final approval, eligible cl",
    "u": "https://claimwatch.org/settlements/elite-diners-settlement",
    "c": true
   },
@@ -382,14 +374,6 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
-   "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
-   "c": true
-  },
-  {
-   "n": "Designed Receivable Solutions Data Incident",
-   "d": "2027-02-08",
-   "p": "See site",
-   "w": "Designed Receivable Solutions detected suspicious activity on its network on or around January 22, 2024, and personal information may have been accessible. A $1.2 million settlement will provide cash payments and credit ",
    "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
    "c": true
   },
@@ -407,6 +391,14 @@
    "p": "Pro rata cash",
    "w": "Paid surcharges at stand-alone, nonbank ATMs between Oct 24, 2007 and Aug 14, 2026.",
    "u": "https://openclassactions.com/settlements/burke-visa-mastercard-atm-fees-settlement.php"
+  },
+  {
+   "n": "Designed Receivable Solutions Data Incident",
+   "d": "2027-02-10",
+   "p": "See site",
+   "w": "Designed Receivable Solutions detected suspicious activity on its network on or around January 22, 2024, and personal information may have been accessible. A $1.2 million settlement will provide cash payments and credit ",
+   "u": "https://claimwatch.org/settlements/north-memorial-health-tracking-pixel-settlement",
+   "c": true
   },
   {
    "n": "North Memorial Health Tracking Pixel",
@@ -429,15 +421,23 @@
    "d": "2027-02-12",
    "p": "See site",
    "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
-   "u": "https://claimwatch.org/settlements/krave-kratom-settlement",
+   "u": "https://claimwatch.org/settlements/essex-property-trust-security-deposit-settlement",
    "c": true
   },
   {
-   "n": "ASAS Group",
+   "n": "Krave Kratom",
    "d": "2027-02-16",
    "p": "See site",
-   "w": "The page does not state what the defendant allegedly did or why the settlement is being paid.",
-   "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
+   "w": "The lawsuit alleges Ashlynn Marketing Group sold Krave kratom powder, capsules, extracts, and Se7en or Krave Hydroxy 7-OH products without disclosing that they are addictive, cause physical dependence, and can produce op",
+   "u": "https://claimwatch.org/settlements/dhillon-foods-class-action-settlement",
+   "c": true
+  },
+  {
+   "n": "Dhillon Foods",
+   "d": "2027-02-16",
+   "p": "See site",
+   "w": "The page does not state the specific allegations against Dhillon Foods, Inc. It provides notice of a class action settlement and lists important dates.",
+   "u": "https://claimwatch.org/settlements/heritage-holdings-data-breach-settlement",
    "c": true
   },
   {
@@ -449,19 +449,19 @@
    "c": false
   },
   {
-   "n": "Dhillon Foods",
+   "n": "ASAS Group",
    "d": "2027-02-17",
    "p": "See site",
-   "w": "The page does not state the specific allegations against Dhillon Foods, Inc. It provides notice of a class action settlement and lists important dates.",
-   "u": "https://claimwatch.org/settlements/first-general-bank-class-action-settlement",
+   "w": "The page does not state what the defendant allegedly did or why the settlement is being paid.",
+   "u": "https://claimwatch.org/settlements/intelliloan-data-breach-settlement",
    "c": true
   },
   {
    "n": "First General Bank",
-   "d": "2027-02-17",
+   "d": "2027-02-18",
    "p": "See site",
    "w": "The page does not describe the underlying allegations. It states that a class action settlement has been reached in Lee v. First General Bank, and provides the settlement agreement and class notice.",
-   "u": "https://claimwatch.org/settlements/intelliloan-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/os-restaurant-services-class-action-settlement",
    "c": true
   },
   {
