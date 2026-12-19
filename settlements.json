@@ -1,15 +1,7 @@
 {
- "generated_at": "2026-12-18T20:51:15+00:00",
- "scraped_count": 61,
+ "generated_at": "2026-12-19T05:46:42+00:00",
+ "scraped_count": 56,
  "items": [
-  {
-   "n": "Get new claim opportunities by email",
-   "d": "2026-12-18",
-   "p": "See site",
-   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
-   "u": "https://claimwatch.org/settlements/ahs-management-company-wages-settlement",
-   "c": true
-  },
   {
    "n": "Apple Intelligence / Siri ($250M)",
    "d": "2026-12-21",
@@ -70,10 +62,10 @@
    "c": true
   },
   {
-   "n": "WCAY",
+   "n": "Mixbook Discount Advertising",
    "d": "2026-12-28",
    "p": "See site",
-   "w": "The page does not describe what the defendant allegedly did or why the settlement was reached. It only provides settlement administration details for the class action case Blow v WCAY, Inc., et al.",
+   "w": "The lawsuit alleges that Mixbook deceptively advertised various discounts on its website, mixbook.com. Mixbook denies any liability or wrongdoing, but agreed to settle to resolve the claims.",
    "u": "https://claimwatch.org/settlements/howard-and-co-data-incident-settlement",
    "c": true
   },
@@ -94,14 +86,6 @@
    "c": true
   },
   {
-   "n": "Mixbook Discount Pricing",
-   "d": "2026-12-28",
-   "p": "$12.00",
-   "w": "You bought a product advertised at a discount on mixbook.com while you were in California, Oregon or Washington, between June 1, 2022 and March 1, 2026. Case: Stoneham v. Interactive Memories (Mixbook). No proof needed. ",
-   "u": "https://www.mbpricingsettlement.com/",
-   "c": false
-  },
-  {
    "n": "GoodRx Privacy ($32M)",
    "d": "2026-12-29",
    "p": "Equal share of fund",
@@ -109,10 +93,10 @@
    "u": "https://openclassactions.com/settlements/privacy/goodrx-privacy-class-action-settlement.php"
   },
   {
-   "n": "Mixbook Discount Advertising",
+   "n": "WCAY",
    "d": "2026-12-29",
    "p": "See site",
-   "w": "The lawsuit alleges that Mixbook deceptively advertised various discounts on its website, mixbook.com. Mixbook denies any liability or wrongdoing, but agreed to settle to resolve the claims.",
+   "w": "The page does not describe what the defendant allegedly did or why the settlement was reached. It only provides settlement administration details for the class action case Blow v WCAY, Inc., et al.",
    "u": "https://claimwatch.org/settlements/goodrx-data-privacy-settlement",
    "c": true
   },
@@ -204,17 +188,9 @@
   },
   {
    "n": "ExpressVPN Auto-Renewal",
-   "d": "2027-01-12",
-   "p": "See site",
-   "w": "The lawsuit alleges ExpressVPN’s autorenewal practices violated California consumer protection statutes. ExpressVPN denies any wrongdoing and says it has complied with all applicable laws. The court has not decided who i",
-   "u": "https://claimwatch.org/settlements/compumedics-usa-data-breach-settlement",
-   "c": true
-  },
-  {
-   "n": "TriCal",
    "d": "2027-01-13",
    "p": "See site",
-   "w": "The page does not describe what TriCal, Inc. allegedly did. It only states that a settlement has been reached in this class action and provides court and administrator contact information.",
+   "w": "The lawsuit alleges ExpressVPN’s autorenewal practices violated California consumer protection statutes. ExpressVPN denies any wrongdoing and says it has complied with all applicable laws. The court has not decided who i",
    "u": "https://claimwatch.org/settlements/renkim-data-incident-settlement",
    "c": true
   },
@@ -227,10 +203,10 @@
    "c": true
   },
   {
-   "n": "Woodloch Data Incident",
+   "n": "TriCal",
    "d": "2027-01-15",
    "p": "See site",
-   "w": "During the May 2024 targeted cyberattack on Woodloch's computer systems, certain files containing private information were accessed. The information may have included names, addresses, Social Security numbers, dates of b",
+   "w": "The page does not describe what TriCal, Inc. allegedly did. It only states that a settlement has been reached in this class action and provides court and administrator contact information.",
    "u": "https://claimwatch.org/settlements/retina-consultants-of-america-web-tracking-settlement",
    "c": true
   },
@@ -239,15 +215,15 @@
    "d": "2027-01-17",
    "p": "See site",
    "w": "The lawsuit alleges that between October 24, 2019 and October 31, 2025, the Retina Entities used Meta Pixel, Google Analytics, Google Tag Manager, and other web tracking technologies on their websites and patient portals",
-   "u": "https://claimwatch.org/settlements/mosquito-squad-tcpa-settlement",
+   "u": "https://claimwatch.org/settlements/case-foods-inc-data-breach-settlement",
    "c": true
   },
   {
    "n": "Mosquito Squad TCPA",
-   "d": "2027-01-17",
+   "d": "2027-01-18",
    "p": "See site",
    "w": "The lawsuit claims that Mosquito Squad of Fairfield and Westchester County placed unsolicited prerecorded voice messages to cell phones and landlines to advertise its services, allegedly violating the Telephone Consumer ",
-   "u": "https://claimwatch.org/settlements/case-foods-inc-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/mid-michigan-medical-billing-service-data-breach-settlement",
    "c": true
   },
   {
@@ -375,15 +351,15 @@
    "d": "2027-02-02",
    "p": "See site",
    "w": "VNA of Texas experienced a data incident on or around July 17, 2025. A proposed class action settlement has been reached to resolve legal claims arising from that incident. If the Court grants final approval, eligible cl",
-   "u": "https://claimwatch.org/settlements/elite-diners-settlement",
+   "u": "https://claimwatch.org/settlements/methodist-home-care-data-breach-settlement",
    "c": true
   },
   {
    "n": "Elite Diners",
-   "d": "2027-02-02",
+   "d": "2027-02-03",
    "p": "See site",
    "w": "The page is the settlement administration page for the case Mojaddidi et al. v. Elite Diners, LLC et al. It does not describe the allegations against Elite Diners or why they are paying. No wrongdoing is mentioned on the",
-   "u": "https://claimwatch.org/settlements/methodist-home-care-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/quatrro-data-incident-settlement",
    "c": true
   },
   {
@@ -414,7 +390,7 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
-   "u": "https://claimwatch.org/settlements/millcreek-pediatrics-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/designed-receivable-solutions-data-incident-settlement",
    "c": true
   },
   {
@@ -431,14 +407,6 @@
    "p": "Pro rata cash",
    "w": "Paid surcharges at stand-alone, nonbank ATMs between Oct 24, 2007 and Aug 14, 2026.",
    "u": "https://openclassactions.com/settlements/burke-visa-mastercard-atm-fees-settlement.php"
-  },
-  {
-   "n": "Bigelow Tea Made in USA",
-   "d": "2027-02-10",
-   "p": "See site",
-   "w": "The lawsuit alleges that R.C. Bigelow falsely and deceptively advertised certain tea products as manufactured in the USA. Bigelow denies the allegations. The parties agreed to settle to avoid the costs and uncertainty of",
-   "u": "https://claimwatch.org/settlements/north-memorial-health-tracking-pixel-settlement",
-   "c": true
   },
   {
    "n": "North Memorial Health Tracking Pixel",
@@ -461,23 +429,15 @@
    "d": "2027-02-12",
    "p": "See site",
    "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
-   "u": "https://claimwatch.org/settlements/essex-property-trust-security-deposit-settlement",
+   "u": "https://claimwatch.org/settlements/krave-kratom-settlement",
    "c": true
   },
   {
-   "n": "Krave Kratom",
+   "n": "Dhillon Foods",
    "d": "2027-02-16",
    "p": "See site",
-   "w": "The lawsuit alleges Ashlynn Marketing Group sold Krave kratom powder, capsules, extracts, and Se7en or Krave Hydroxy 7-OH products without disclosing that they are addictive, cause physical dependence, and can produce op",
-   "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
-   "c": true
-  },
-  {
-   "n": "ASAS Group",
-   "d": "2027-02-16",
-   "p": "See site",
-   "w": "The page does not state what the defendant allegedly did or why the settlement is being paid.",
-   "u": "https://claimwatch.org/settlements/dhillon-foods-class-action-settlement",
+   "w": "The page does not state the specific allegations against Dhillon Foods, Inc. It provides notice of a class action settlement and lists important dates.",
+   "u": "https://claimwatch.org/settlements/heritage-holdings-data-breach-settlement",
    "c": true
   },
   {
@@ -489,10 +449,10 @@
    "c": false
   },
   {
-   "n": "Dhillon Foods",
+   "n": "ASAS Group",
    "d": "2027-02-17",
    "p": "See site",
-   "w": "The page does not state the specific allegations against Dhillon Foods, Inc. It provides notice of a class action settlement and lists important dates.",
+   "w": "The page does not state what the defendant allegedly did or why the settlement is being paid.",
    "u": "https://claimwatch.org/settlements/first-general-bank-class-action-settlement",
    "c": true
   },
