@@ -15,6 +15,7 @@ import re
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -229,17 +230,39 @@ def diag(label, cs):
 
 
 def parse_claimwatch(h, page):
-    out, cs = [], chunks(h)
-    for title, body in cs:
-        t = to_text(body)
-        m = re.search(r"(?im)^(.*?)\s*no proof needed", t)
-        d = parse_date(m.group(1)) if m else None
-        if not d:
+    # A ClaimWatch result is one anchor wrapping its badges, heading and description.
+    # Splitting at headings loses the opening anchor and borrows the next card's URL.
+    out = []
+    h = re.sub(r"(?is)<(script|style|noscript)\b[^>]*>.*?</\1>", "", h)
+    for match in re.finditer(r"(?is)<a\b([^>]*)>((?:(?!<a\b).)*?)</a\s*>", h):
+        attrs, body = match.groups()
+        href = re.search(r"""(?i)(?:^|\s)href\s*=\s*(["'])(.*?)\1""", attrs)
+        if not href:
             continue
-        desc = next((l for l in t.split("\n") if len(l) > 40 and not parse_date(l[:25])), "")
-        out.append(entry(title, d, "", desc, first_link(body, page)))
+        url = urljoin(page, htmllib.unescape(href.group(2)))
+        parts = urlsplit(url)
+        if (parts.scheme != "https" or parts.netloc != "claimwatch.org"
+                or not re.fullmatch(r"/settlements/[a-z0-9-]+-settlement/?", parts.path)
+                or parts.query or parts.fragment):
+            continue
+        headings = list(re.finditer(r"(?is)<h([234])\b[^>]*>(.*?)</h\1\s*>", body))
+        if len(headings) != 1:
+            continue
+        heading = headings[0]
+        title = " ".join(to_text(heading.group(2)).split())
+        badges = to_text(body[:heading.start()]).splitlines()
+        if "no proof needed" not in [b.casefold() for b in badges]:
+            continue
+        dates = [parse_date(b) for b in badges]
+        dates = [d for d in dates if d]
+        if not title or len(dates) != 1:
+            continue
+        desc = next((" ".join(to_text(p).split()) for p in
+                     re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", body[heading.end():])
+                     if len(to_text(p)) > 40), "")
+        out.append(entry(title, dates[0], "", desc, url))
     if not out:
-        diag("ClaimWatch", cs)
+        print("   [diag] ClaimWatch: no complete linked settlement cards")
     return out
 
 
@@ -276,7 +299,8 @@ def src_fileyourclaim():
 SOURCES = [
     ("OpenClassActions", src_openclassactions),
     ("ClaimDepot", src_claimdepot),
-    ("ClaimWatch", src_claimwatch),
+    # ClaimWatch stays link-only until its no-proof labels can be validated.
+    # The repaired parser is retained with regression tests for later re-enabling.
     ("FileYourClaim", src_fileyourclaim),
 ]
 
@@ -316,10 +340,11 @@ def main():
             items.append(s)
     items = [i for i in items if i["d"] >= today.isoformat()]
     items.sort(key=lambda i: i["d"])
+    scraped_count = sum(i not in seed for i in items)
     out = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-           "scraped_count": len(items) - len(seed), "items": items}
+           "scraped_count": scraped_count, "items": items}
     (ROOT / "settlements.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-    print("wrote settlements.json with %d items (%d new beyond seed)" % (len(items), len(items) - len(seed)))
+    print("wrote settlements.json with %d items (%d new beyond seed)" % (len(items), scraped_count))
     return 0
 
 

@@ -52,7 +52,7 @@ ul.src{padding-left:18px;font-size:.9rem}
   <li><a href="https://www.claimdepot.com/no-proof-class-action-settlements">ClaimDepot: no-proof settlements</a></li>
   <li><a href="https://settlementinsight.com/class-action-settlements-no-proof-of-purchase">SettlementInsight: no-proof settlements</a></li>
   <li><a href="https://www.moneypilot.com/blog/class-action-settlements-no-proof-needed">MoneyPilot: no-proof settlements</a></li>
-  <li><a href="https://claimwatch.org/settlements/no-proof">ClaimWatch: no-proof settlements</a></li>
+  <li><a href="https://claimwatch.org/settlements/no-proof">ClaimWatch: no-proof settlements (manual verification only)</a></li>
   <li><a href="https://topclassactions.com/category/lawsuit-settlements/open-lawsuit-settlements/">Top Class Actions: open settlements</a></li>
   <li><a href="https://openclassactions.com/settlements.php">OpenClassActions: full open-settlements directory</a></li>
   <li><a href="https://www.claimdepot.com/settlements">ClaimDepot: all settlements (filter by "No Proof")</a></li>
@@ -91,7 +91,10 @@ async function load(){
     const r = await fetch("settlements.json?t="+Date.now(), {cache:"no-store"});
     if(!r.ok) throw new Error(r.status);
     const j = await r.json();
-    S = j.items; generated = j.generated_at;
+    // ClaimWatch is link-only: also protect against an older scheduled snapshot
+    // being published while the scraper change is being deployed.
+    S = j.items.filter(s => !/^https:\/\/(?:www\.)?claimwatch\.org(?:[/:?#]|$)/i.test(s.u || ""));
+    generated = j.generated_at;
     const g = new Date(generated);
     $("#gen").textContent = "Sources last scanned " + g.toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) + ".";
     $("#stamp").textContent = "";
