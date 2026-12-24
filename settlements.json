@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T11:58:57+00:00",
- "scraped_count": 43,
+ "generated_at": "2026-12-24T19:17:16+00:00",
+ "scraped_count": 44,
  "items": [
   {
    "n": "Get new claim opportunities by email",
    "d": "2026-12-24",
    "p": "See site",
    "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
-   "u": "https://claimwatch.org/settlements/cbiz-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/antigo-construction-data-breach-settlement",
    "c": true
   },
   {
@@ -18,10 +18,10 @@
    "c": true
   },
   {
-   "n": "Missouri Delta Medical Center",
+   "n": "Howard and Co. Data Incident",
    "d": "2026-12-28",
    "p": "See site",
-   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
+   "w": "In September 2024, Howard and Co.'s computer systems were affected by a cyberattack. Files containing private information, including names, Social Security numbers, financial account information, payment card information",
    "u": "https://claimwatch.org/settlements/mixbook-discount-advertising-settlement",
    "c": true
   },
@@ -30,15 +30,15 @@
    "d": "2026-12-28",
    "p": "See site",
    "w": "The lawsuit alleges that Mixbook deceptively advertised various discounts on its website, mixbook.com. Mixbook denies any liability or wrongdoing. The settlement resolves the claims and provides $12 awards to eligible cu",
-   "u": "https://claimwatch.org/settlements/howard-and-co-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/missouri-delta-medical-center-settlement",
    "c": true
   },
   {
-   "n": "Howard and Co. Data Incident",
+   "n": "Missouri Delta Medical Center",
    "d": "2026-12-28",
    "p": "See site",
-   "w": "In September 2024, Howard and Co.'s computer systems were affected by a cyberattack. Files containing private information, including names, Social Security numbers, financial account information, payment card information",
-   "u": "https://claimwatch.org/settlements/park-dental-data-breach-settlement",
+   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
+   "u": "https://claimwatch.org/settlements/kelly-associates-insurance-group-data-breach-settlement",
    "c": true
   },
   {
@@ -47,6 +47,14 @@
    "p": "Equal share of fund",
    "w": "Used a GoodRx website, app or service (including GoodRx Gold, HeyDoctor or GoodRx Care) before April 20, 2024.",
    "u": "https://openclassactions.com/settlements/privacy/goodrx-privacy-class-action-settlement.php"
+  },
+  {
+   "n": "Equifax Credit Report",
+   "d": "2026-12-29",
+   "p": "See site",
+   "w": "Equifax allegedly reported information about consumers to third parties between March 17 and April 8, 2022 that was affected by a coding issue on one of its servers. The settlement compensates consumers whose credit repo",
+   "u": "https://claimwatch.org/settlements/goodrx-data-privacy-settlement",
+   "c": true
   },
   {
    "n": "GoodRx Data Privacy",
@@ -100,15 +108,15 @@
    "d": "2027-01-07",
    "p": "See site",
    "w": "The lawsuit alleged that the defendants terminated life insurance policies without complying with California Insurance Code sections 10113.71 and 10113.72, which require certain grace periods, lapse notices, and the righ",
-   "u": "https://claimwatch.org/settlements/city-of-new-york-central-booking-settlement",
+   "u": "https://claimwatch.org/settlements/bank-of-america-unused-vacation-settlement",
    "c": true
   },
   {
    "n": "City of New York Central Booking",
-   "d": "2027-01-07",
+   "d": "2027-01-08",
    "p": "See site",
    "w": "The City of New York was sued over the conditions in its Central Booking facilities. The lawsuits claimed detainees were held in unconstitutional conditions. The City agreed to pay up to $21.5 million into a settlement f",
-   "u": "https://claimwatch.org/settlements/arcare-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/lake-regional-health-system-data-privacy-settlement",
    "c": true
   },
   {
@@ -136,10 +144,10 @@
   },
   {
    "n": "ExpressVPN Auto-Renewal",
-   "d": "2027-01-13",
+   "d": "2027-01-12",
    "p": "See site",
    "w": "The lawsuit alleges ExpressVPN’s autorenewal practices violated California consumer protection statutes. ExpressVPN denies any wrongdoing and says it has complied with all applicable laws. The court has not decided who i",
-   "u": "https://claimwatch.org/settlements/vega-v-trical-settlement",
+   "u": "https://claimwatch.org/settlements/compumedics-usa-data-breach-settlement",
    "c": true
   },
   {
@@ -163,15 +171,15 @@
    "d": "2027-01-18",
    "p": "See site",
    "w": "The Retina Entities allegedly used Meta Pixel, Google Analytics, Google Tag Manager, and other web tracking technologies on their websites and patient portals to transmit personally identifiable information and protected",
-   "u": "https://claimwatch.org/settlements/mid-michigan-medical-billing-service-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/pacificwoodtech-settlement",
    "c": true
   },
   {
    "n": "PacificWoodtech",
-   "d": "2027-01-19",
+   "d": "2027-01-18",
    "p": "See site",
    "w": "The page does not state what the defendant allegedly did or why they are paying.",
-   "u": "https://claimwatch.org/settlements/picis-clinical-solutions-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/mid-michigan-medical-billing-service-data-breach-settlement",
    "c": true
   },
   {
@@ -179,14 +187,6 @@
    "d": "2027-01-21",
    "p": "See site",
    "w": "The lawsuit alleged that Defendants charged fees, including parking fees, that were not included in the advertised price of hotel rooms at MarBrisa Carlsbad. Defendants deny all allegations of wrongdoing. The parties set",
-   "u": "https://claimwatch.org/settlements/columbia-university-data-breach-settlement",
-   "c": true
-  },
-  {
-   "n": "Multi-Color Corporation",
-   "d": "2027-01-21",
-   "p": "See site",
-   "w": "The page does not describe the alleged conduct. It states that a class action settlement has been reached in Figueroa, et al. v. Multi-Color Corporation and provides settlement documents and deadlines.",
    "u": "https://claimwatch.org/settlements/warrior-met-coal-data-breach-settlement",
    "c": true
   },
@@ -199,19 +199,19 @@
    "c": false
   },
   {
+   "n": "Multi-Color Corporation",
+   "d": "2027-01-22",
+   "p": "See site",
+   "w": "The page does not describe the alleged conduct. It states that a class action settlement has been reached in Figueroa, et al. v. Multi-Color Corporation and provides settlement documents and deadlines.",
+   "u": "https://claimwatch.org/settlements/7tabz-failure-to-disclose-settlement",
+   "c": true
+  },
+  {
    "n": "7Tabz",
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit alleges 7Tabz Retail, LLC and 7Tabz Distribution, LLC sold 7Tabz brand products containing 7-hydroxymitragynine (7-OH) or mitragynine pseudoindoxyl without disclosing the risks of addiction, dependence, and w",
-   "u": "https://claimwatch.org/settlements/gateway-data-incident-settlement",
-   "c": true
-  },
-  {
-   "n": "Gateway Data Incident",
-   "d": "2027-01-25",
-   "p": "See site",
-   "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
-   "u": "https://claimwatch.org/settlements/ceva-contract-logistics-pay-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/cornwell-quality-tools-data-incident-settlement",
    "c": true
   },
   {
@@ -219,7 +219,15 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit claims that Ceva's Washington job postings did not disclose pay or benefits information in violation of Washington's Equal Pay and Opportunities Act. Ceva disputes the claims and says it violated no law, and ",
-   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
+   "u": "https://claimwatch.org/settlements/gateway-data-incident-settlement",
+   "c": true
+  },
+  {
+   "n": "Gateway Data Incident",
+   "d": "2027-01-26",
+   "p": "See site",
+   "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
+   "u": "https://claimwatch.org/settlements/doctors-imaging-group-data-breach-settlement",
    "c": true
   },
   {
@@ -301,11 +309,11 @@
    "c": true
   },
   {
-   "n": "Covenant Health Data Security",
+   "n": "DXP Enterprises",
    "d": "2027-02-11",
    "p": "See site",
-   "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
-   "u": "https://claimwatch.org/settlements/dxp-enterprises-class-action-settlement",
+   "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
+   "u": "https://claimwatch.org/settlements/covenant-health-data-security-settlement",
    "c": true
   },
   {
@@ -317,10 +325,10 @@
    "c": false
   },
   {
-   "n": "DXP Enterprises",
+   "n": "Covenant Health Data Security",
    "d": "2027-02-12",
    "p": "See site",
-   "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
+   "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
    "u": "https://claimwatch.org/settlements/oceanfirst-bank-overdraft-fees-settlement",
    "c": true
   },
@@ -337,7 +345,7 @@
    "d": "2027-02-16",
    "p": "See site",
    "w": "The lawsuit claims Ashlynn Marketing Group sold Krave kratom and 7-OH products without disclosing that they are addictive, cause physical dependence, and produce opioid-like withdrawal. Ashlynn Marketing Group denies any",
-   "u": "https://claimwatch.org/settlements/aecon-washington-wage-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/asas-group-class-action-settlement",
    "c": true
   },
   {
@@ -471,14 +479,14 @@
    "d": "2027-05-31",
    "p": "See site",
    "w": "Natera is settling a class action lawsuit related to billing for noninvasive prenatal testing and genetic carrier screening. The settlement covers patients who were billed above certain amounts between July 10, 2019 and ",
-   "u": "https://claimwatch.org/settlements/family-dollar-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/family-dollar-40-million-deceptive-pricing-settlement",
    "c": true
   },
   {
-   "n": "Family Dollar Listed Prices",
+   "n": "Family Dollar",
    "d": "2027-11-12",
    "p": "See site",
-   "w": "Family Dollar reached a class action settlement related to its listed prices in an FTC case. The page does not detail the specific allegations. Eligible shoppers can receive a $5 gift card.",
+   "w": "Family Dollar allegedly charged customers more than the listed price for products between 2023 and 2026. As part of the settlement, eligible customers can receive a $5 Family Dollar gift card.",
    "u": "https://claimwatch.org/settlements/providence-homeowners-association-housing-choice-voucher-settlement",
    "c": true
   }
