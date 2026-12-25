@@ -1,15 +1,7 @@
 {
- "generated_at": "2026-12-24T19:17:16+00:00",
- "scraped_count": 44,
+ "generated_at": "2026-12-25T00:52:44+00:00",
+ "scraped_count": 43,
  "items": [
-  {
-   "n": "Get new claim opportunities by email",
-   "d": "2026-12-24",
-   "p": "See site",
-   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
-   "u": "https://claimwatch.org/settlements/antigo-construction-data-breach-settlement",
-   "c": true
-  },
   {
    "n": "Equifax Credit Reporting Error ($100M)",
    "d": "2026-12-28",
@@ -231,14 +223,6 @@
    "c": true
   },
   {
-   "n": "Genesys $2.5M Domestic Violence Hotline Privacy",
-   "d": "2027-01-29",
-   "p": "About $390",
-   "w": "The settlement class covers all natural persons who, while residents of and present in California, communicated with the National Domestic Violence Hotline through any channel from April 11, 2023 to the date of final jud",
-   "u": "https://openclassactions.com/settlements/privacy/genesys-domestic-violence-hotline-privacy-class-action-settlement.php",
-   "c": false
-  },
-  {
    "n": "Lakeside Pediatric Data Incident",
    "d": "2027-01-29",
    "p": "See site",
@@ -252,6 +236,14 @@
    "p": "See site",
    "w": "The page announces a class action and Private Attorneys General Act (PAGA) settlement involving Los Angeles Education Corps. It does not describe the specific allegations or why the defendant is paying. The settlement is",
    "u": "https://claimwatch.org/settlements/genesys-cloud-services-privacy-settlement",
+   "c": true
+  },
+  {
+   "n": "Genesys Cloud Services Privacy",
+   "d": "2027-01-29",
+   "p": "See site",
+   "w": "The complaint alleges Genesys' software captured or logged communications involving the National Domestic Violence Hotline without appropriate consent, potentially violating California privacy laws. The complaint does no",
+   "u": "https://claimwatch.org/settlements/meta-new-mexico-privacy-penalty",
    "c": true
   },
   {
