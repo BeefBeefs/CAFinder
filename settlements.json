@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T15:43:03+00:00",
- "scraped_count": 40,
+ "generated_at": "2026-12-27T21:06:30+00:00",
+ "scraped_count": 42,
  "items": [
   {
    "n": "Equifax Credit Reporting Error ($100M)",
@@ -141,6 +141,14 @@
    "p": "Pro rata cash per pair",
    "w": "Floridians who bought Costa sunglasses from 2013 to 2018.",
    "u": "https://openclassactions.com/settlements/costa-del-mar-florida-sunglasses-class-action-settlement.php"
+  },
+  {
+   "n": "Renkim Data Incident",
+   "d": "2027-01-13",
+   "p": "$40.00",
+   "w": "Renkim Corporation, a billing and collections mailer, sent you notice that your information was involved in its data incident. The case is Cundiff v. Renkim Corporation in the Circuit Court for Wayne County, Michigan. Th",
+   "u": "https://www.renkimdatasettlement.com/",
+   "c": false
   },
   {
    "n": "TriCal",
@@ -331,6 +339,14 @@
    "w": "The page does not state what the defendant allegedly did or why the settlement is being paid.",
    "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
    "c": true
+  },
+  {
+   "n": "BuyAlerts Text Messages",
+   "d": "2027-02-16",
+   "p": "$3,600,000",
+   "w": "You got more than one marketing text from BuyAlerts within 12 months, after replying stop or while your number was on the Do Not Call registry, between January 1, 2022 and August 7, 2026. Case: Sandra Reyes, et al. v. Li",
+   "u": "https://www.buyalertstcpasettlement.com/",
+   "c": false
   },
   {
    "n": "OS Restaurant Services",
