@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T21:06:30+00:00",
- "scraped_count": 42,
+ "generated_at": "2026-12-28T07:29:25+00:00",
+ "scraped_count": 40,
  "items": [
   {
    "n": "Equifax Credit Reporting Error ($100M)",
@@ -14,6 +14,14 @@
    "d": "2026-12-28",
    "p": "See site",
    "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
+   "u": "https://claimwatch.org/settlements/park-dental-data-breach-settlement",
+   "c": true
+  },
+  {
+   "n": "Mixbook Discount Advertising",
+   "d": "2026-12-28",
+   "p": "See site",
+   "w": "The lawsuit alleges that Mixbook deceptively advertised various discounts on its website, mixbook.com. Mixbook denies any liability or wrongdoing. The settlement resolves the claims and provides $12 awards to eligible cu",
    "u": "https://claimwatch.org/settlements/howard-and-co-data-incident-settlement",
    "c": true
   },
@@ -22,22 +30,6 @@
    "d": "2026-12-28",
    "p": "See site",
    "w": "In September 2024, Howard and Co.'s computer systems were affected by a cyberattack. Files containing private information, including names, Social Security numbers, financial account information, payment card information",
-   "u": "https://claimwatch.org/settlements/kelly-associates-insurance-group-data-breach-settlement",
-   "c": true
-  },
-  {
-   "n": "Mixbook Discount Advertising",
-   "d": "2026-12-28",
-   "p": "See site",
-   "w": "The lawsuit alleges that Mixbook deceptively advertised various discounts on its website, mixbook.com. Mixbook denies any liability or wrongdoing. The settlement resolves the claims and provides $12 awards to eligible cu",
-   "u": "https://claimwatch.org/settlements/missouri-delta-medical-center-settlement",
-   "c": true
-  },
-  {
-   "n": "Missouri Delta Medical Center",
-   "d": "2026-12-28",
-   "p": "See site",
-   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
    "u": "https://claimwatch.org/settlements/equifax-credit-report-settlement",
    "c": true
   },
@@ -49,10 +41,10 @@
    "u": "https://openclassactions.com/settlements/privacy/goodrx-privacy-class-action-settlement.php"
   },
   {
-   "n": "Equifax Credit Report",
+   "n": "Missouri Delta Medical Center",
    "d": "2026-12-29",
    "p": "See site",
-   "w": "Equifax allegedly reported information about consumers to third parties between March 17 and April 8, 2022 that was affected by a coding issue on one of its servers. The settlement compensates consumers whose credit repo",
+   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
    "u": "https://claimwatch.org/settlements/goodrx-data-privacy-settlement",
    "c": true
   },
@@ -92,6 +84,14 @@
    "d": "2027-01-05",
    "p": "See site",
    "w": "Plaintiffs allege that MultiCare and Dr. Jason Dreyer performed medically unnecessary or improper spine surgeries at MultiCare Deaconess and Valley hospitals in Spokane County between July 23, 2019 and March 10, 2021, ca",
+   "u": "https://claimwatch.org/settlements/seatgeek-ticket-fee-settlement-seatgeeknevadaclassaction",
+   "c": true
+  },
+  {
+   "n": "SeatGeek Ticket Fee",
+   "d": "2027-01-05",
+   "p": "See site",
+   "w": "The lawsuit alleged that SeatGeek did not disclose the total cost of electronic tickets to events in Nevada, including all fees, before the tickets were selected for purchase, in violation of Nevada's Ticket Reseller Law",
    "u": "https://claimwatch.org/settlements/california-mattress-pricing-settlement",
    "c": true
   },
@@ -104,19 +104,11 @@
    "c": true
   },
   {
-   "n": "SeatGeek Ticket Fee",
-   "d": "2027-01-06",
-   "p": "See site",
-   "w": "The lawsuit alleged that SeatGeek did not disclose the total cost of electronic tickets to events in Nevada, including all fees, before the tickets were selected for purchase, in violation of Nevada's Ticket Reseller Law",
-   "u": "https://claimwatch.org/settlements/wilcac-life-insurance-termination-settlement",
-   "c": true
-  },
-  {
    "n": "Wilcac Life Insurance Termination",
    "d": "2027-01-07",
    "p": "See site",
    "w": "The lawsuit alleged that the defendants terminated life insurance policies without complying with California Insurance Code sections 10113.71 and 10113.72, which require certain grace periods, lapse notices, and the righ",
-   "u": "https://claimwatch.org/settlements/bank-of-america-unused-vacation-settlement",
+   "u": "https://claimwatch.org/settlements/arcare-data-breach-settlement",
    "c": true
   },
   {
@@ -163,15 +155,15 @@
    "d": "2027-01-18",
    "p": "See site",
    "w": "The Retina Entities allegedly used Meta Pixel, Google Analytics, Google Tag Manager, and other web tracking technologies on their websites and patient portals to transmit personally identifiable information and protected",
-   "u": "https://claimwatch.org/settlements/pacificwoodtech-settlement",
+   "u": "https://claimwatch.org/settlements/mid-michigan-medical-billing-service-data-breach-settlement",
    "c": true
   },
   {
    "n": "PacificWoodtech",
-   "d": "2027-01-18",
+   "d": "2027-01-19",
    "p": "See site",
    "w": "The page does not state what the defendant allegedly did or why they are paying.",
-   "u": "https://claimwatch.org/settlements/mid-michigan-medical-billing-service-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/picis-clinical-solutions-data-breach-settlement",
    "c": true
   },
   {
@@ -179,7 +171,7 @@
    "d": "2027-01-21",
    "p": "See site",
    "w": "The lawsuit alleged that Defendants charged fees, including parking fees, that were not included in the advertised price of hotel rooms at MarBrisa Carlsbad. Defendants deny all allegations of wrongdoing. The parties set",
-   "u": "https://claimwatch.org/settlements/warrior-met-coal-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/columbia-university-data-breach-settlement",
    "c": true
   },
   {
@@ -187,7 +179,7 @@
    "d": "2027-01-21",
    "p": "See site",
    "w": "The page does not describe the alleged conduct. It states that a class action settlement has been reached in Figueroa, et al. v. Multi-Color Corporation and provides settlement documents and deadlines.",
-   "u": "https://claimwatch.org/settlements/columbia-university-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/warrior-met-coal-data-breach-settlement",
    "c": true
   },
   {
@@ -203,7 +195,7 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit alleges 7Tabz Retail, LLC and 7Tabz Distribution, LLC sold 7Tabz brand products containing 7-hydroxymitragynine (7-OH) or mitragynine pseudoindoxyl without disclosing the risks of addiction, dependence, and w",
-   "u": "https://claimwatch.org/settlements/cornwell-quality-tools-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
    "c": true
   },
   {
@@ -211,23 +203,23 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
-   "u": "https://claimwatch.org/settlements/disa-global-solutions-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/ceva-contract-logistics-pay-disclosure-settlement",
    "c": true
   },
   {
    "n": "Ceva Contract Logistics Pay Disclosure",
-   "d": "2027-01-26",
+   "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit claims that Ceva's Washington job postings did not disclose pay or benefits information in violation of Washington's Equal Pay and Opportunities Act. Ceva disputes the claims and says it violated no law, and ",
-   "u": "https://claimwatch.org/settlements/doctors-imaging-group-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/cornwell-quality-tools-data-incident-settlement",
    "c": true
   },
   {
    "n": "Los Angeles Education Corps Class Action and PAGA",
-   "d": "2027-01-29",
+   "d": "2027-02-01",
    "p": "See site",
    "w": "The page announces a class action and Private Attorneys General Act (PAGA) settlement involving Los Angeles Education Corps. It does not describe the specific allegations or why the defendant is paying. The settlement is",
-   "u": "https://claimwatch.org/settlements/meta-new-mexico-privacy-penalty",
+   "u": "https://claimwatch.org/settlements/vna-of-texas-data-incident-settlement",
    "c": true
   },
   {
@@ -266,7 +258,7 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
-   "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
+   "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
    "c": true
   },
   {
@@ -274,7 +266,7 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
-   "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/designed-receivable-solutions-data-incident-settlement",
    "c": true
   },
   {
@@ -289,14 +281,6 @@
    "d": "2027-02-11",
    "p": "See site",
    "w": "Designed Receivable Solutions detected suspicious activity on its network on or around January 22, 2024, and personal information may have been accessible. A $1.2 million settlement will provide cash payments and credit ",
-   "u": "https://claimwatch.org/settlements/dxp-enterprises-class-action-settlement",
-   "c": true
-  },
-  {
-   "n": "DXP Enterprises",
-   "d": "2027-02-11",
-   "p": "See site",
-   "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
    "u": "https://claimwatch.org/settlements/covenant-health-data-security-settlement",
    "c": true
   },
@@ -309,10 +293,10 @@
    "c": false
   },
   {
-   "n": "Covenant Health Data Security",
+   "n": "DXP Enterprises",
    "d": "2027-02-12",
    "p": "See site",
-   "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
+   "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
    "u": "https://claimwatch.org/settlements/oceanfirst-bank-overdraft-fees-settlement",
    "c": true
   },
@@ -329,7 +313,7 @@
    "d": "2027-02-16",
    "p": "See site",
    "w": "The lawsuit claims Ashlynn Marketing Group sold Krave kratom and 7-OH products without disclosing that they are addictive, cause physical dependence, and produce opioid-like withdrawal. Ashlynn Marketing Group denies any",
-   "u": "https://claimwatch.org/settlements/aecon-washington-wage-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/asas-group-class-action-settlement",
    "c": true
   },
   {
@@ -463,14 +447,14 @@
    "d": "2027-05-31",
    "p": "See site",
    "w": "Natera is settling a class action over charges for noninvasive prenatal testing and genetic carrier screening. The page does not describe the specific allegations or whether Natera admits fault.",
-   "u": "https://claimwatch.org/settlements/family-dollar-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/family-dollar-40-million-deceptive-pricing-settlement",
    "c": true
   },
   {
-   "n": "Family Dollar Listed Prices",
+   "n": "Family Dollar",
    "d": "2027-11-12",
    "p": "See site",
-   "w": "Family Dollar reached a class action settlement related to its listed prices in an FTC case. The page does not detail the specific allegations. Eligible shoppers can receive a $5 gift card.",
+   "w": "Family Dollar allegedly charged customers more than the listed price for products between 2023 and 2026. As part of the settlement, eligible customers can receive a $5 Family Dollar gift card.",
    "u": "https://claimwatch.org/settlements/providence-homeowners-association-housing-choice-voucher-settlement",
    "c": true
   }
