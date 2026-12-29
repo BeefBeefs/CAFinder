@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T03:16:55+00:00",
- "scraped_count": 35,
+ "generated_at": "2026-12-29T13:09:06+00:00",
+ "scraped_count": 34,
  "items": [
   {
    "n": "GoodRx Privacy ($32M)",
@@ -10,10 +10,10 @@
    "u": "https://openclassactions.com/settlements/privacy/goodrx-privacy-class-action-settlement.php"
   },
   {
-   "n": "Missouri Delta Medical Center",
+   "n": "Get new claim opportunities by email",
    "d": "2026-12-29",
    "p": "See site",
-   "w": "The lawsuit claimed that Missouri Delta Medical Center used third-party website technologies on its public website, causing certain patient information to be transmitted to third parties. MDMC denies all claims and maint",
+   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
    "u": "https://claimwatch.org/settlements/goodrx-data-privacy-settlement",
    "c": true
   },
@@ -61,15 +61,15 @@
    "d": "2027-01-05",
    "p": "See site",
    "w": "Puffy LLC allegedly advertised false or misleading discounts on mattresses sold on Puffy.com. The settlement resolves the lawsuit, and Puffy denies any liability or wrongdoing. Class members can receive $110 per qualifyi",
-   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/seatgeek-ticket-fee-settlement-seatgeeknevadaclassaction",
    "c": true
   },
   {
    "n": "SeatGeek Ticket Fee",
-   "d": "2027-01-06",
+   "d": "2027-01-05",
    "p": "See site",
    "w": "The lawsuit alleged that SeatGeek did not disclose the total cost of electronic tickets to events in Nevada, including all fees, before the tickets were selected for purchase, in violation of Nevada's Ticket Reseller Law",
-   "u": "https://claimwatch.org/settlements/wilcac-life-insurance-termination-settlement",
+   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
    "c": true
   },
   {
@@ -77,7 +77,7 @@
    "d": "2027-01-07",
    "p": "See site",
    "w": "The lawsuit alleged that the defendants terminated life insurance policies without complying with California Insurance Code sections 10113.71 and 10113.72, which require certain grace periods, lapse notices, and the righ",
-   "u": "https://claimwatch.org/settlements/bank-of-america-unused-vacation-settlement",
+   "u": "https://claimwatch.org/settlements/city-of-new-york-central-booking-settlement",
    "c": true
   },
   {
@@ -85,7 +85,7 @@
    "d": "2027-01-07",
    "p": "See site",
    "w": "The City of New York was sued over the conditions in its Central Booking facilities. The lawsuits claimed detainees were held in unconstitutional conditions. The City agreed to pay up to $21.5 million into a settlement f",
-   "u": "https://claimwatch.org/settlements/arcare-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/bank-of-america-unused-vacation-settlement",
    "c": true
   },
   {
@@ -120,19 +120,11 @@
    "c": true
   },
   {
-   "n": "PacificWoodtech",
-   "d": "2027-01-19",
-   "p": "See site",
-   "w": "The page does not state what the defendant allegedly did or why they are paying.",
-   "u": "https://claimwatch.org/settlements/davita-data-breach-settlement",
-   "c": true
-  },
-  {
-   "n": "Multi-Color Corporation",
+   "n": "Hilton Grand Vacations MarBrisa Hotel Fees",
    "d": "2027-01-21",
    "p": "See site",
-   "w": "The page does not describe the alleged conduct. It states that a class action settlement has been reached in Figueroa, et al. v. Multi-Color Corporation and provides settlement documents and deadlines.",
-   "u": "https://claimwatch.org/settlements/marbrisa-hotel-fees-settlement",
+   "w": "The lawsuit alleged that Defendants charged fees, including parking fees, that were not included in the advertised price of hotel rooms at MarBrisa Carlsbad. Defendants deny all allegations of wrongdoing. The parties set",
+   "u": "https://claimwatch.org/settlements/warrior-met-coal-data-breach-settlement",
    "c": true
   },
   {
@@ -142,14 +134,6 @@
    "w": "See ClaimDepot for who qualifies.",
    "u": "https://www.claimdepot.com/no-proof-class-action-settlements",
    "c": false
-  },
-  {
-   "n": "Hilton Grand Vacations MarBrisa Hotel Fees",
-   "d": "2027-01-22",
-   "p": "See site",
-   "w": "The lawsuit alleged that Defendants charged fees, including parking fees, that were not included in the advertised price of hotel rooms at MarBrisa Carlsbad. Defendants deny all allegations of wrongdoing. The parties set",
-   "u": "https://claimwatch.org/settlements/7tabz-failure-to-disclose-settlement",
-   "c": true
   },
   {
    "n": "7Tabz",
@@ -188,7 +172,7 @@
    "d": "2027-02-01",
    "p": "See site",
    "w": "VNA of Texas experienced a data incident on or around July 17, 2025. A proposed class action settlement has been reached to resolve legal claims arising from that incident. If the Court grants final approval, eligible cl",
-   "u": "https://claimwatch.org/settlements/bigfork-valley-hospital-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/johnson-controls-data-breach-settlement",
    "c": true
   },
   {
@@ -219,6 +203,14 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
+   "u": "https://claimwatch.org/settlements/designed-receivable-solutions-data-incident-settlement",
+   "c": true
+  },
+  {
+   "n": "Designed Receivable Solutions Data Incident",
+   "d": "2027-02-08",
+   "p": "See site",
+   "w": "Designed Receivable Solutions, Inc. detected suspicious activity on its network on or around January 22, 2024, during which personal information of U.S. residents may have been accessible. The company agreed to a $1.2 mi",
    "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
    "c": true
   },
@@ -238,10 +230,10 @@
    "u": "https://openclassactions.com/settlements/burke-visa-mastercard-atm-fees-settlement.php"
   },
   {
-   "n": "Designed Receivable Solutions Data Incident",
+   "n": "Bigelow Tea 'Manufactured in USA'",
    "d": "2027-02-11",
    "p": "See site",
-   "w": "Designed Receivable Solutions, Inc. detected suspicious activity on its network on or around January 22, 2024, during which personal information of U.S. residents may have been accessible. The company agreed to a $1.2 mi",
+   "w": "The lawsuit alleges that R.C. Bigelow falsely and deceptively advertised certain tea products as manufactured in the USA. Bigelow denies the allegations. The parties settled to avoid the costs and uncertainty of litigati",
    "u": "https://claimwatch.org/settlements/dxp-enterprises-class-action-settlement",
    "c": true
   },
@@ -282,7 +274,7 @@
    "d": "2027-02-16",
    "p": "See site",
    "w": "The lawsuit claims Ashlynn Marketing Group sold Krave kratom and 7-OH products without disclosing that they are addictive, cause physical dependence, and produce opioid-like withdrawal. Ashlynn Marketing Group denies any",
-   "u": "https://claimwatch.org/settlements/aecon-washington-wage-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
    "c": true
   },
   {
@@ -365,17 +357,9 @@
   },
   {
    "n": "Bigelow Tea New York",
-   "d": "2027-03-30",
-   "p": "See site",
-   "w": "The lawsuit claims R.C. Bigelow falsely and deceptively advertised certain tea products as 'Manufactured in the USA.' Bigelow denies the allegations. The parties agreed to settle to avoid further litigation.",
-   "u": "https://claimwatch.org/settlements/prageru-video-privacy-settlement",
-   "c": true
-  },
-  {
-   "n": "PragerU Video Privacy",
    "d": "2027-04-14",
    "p": "See site",
-   "w": "The lawsuit alleged PragerU used third-party tracking pixels on its web pages, which plaintiffs claim shared video-viewing information in violation of the Video Privacy Protection Act. PragerU denies wrongdoing and the c",
+   "w": "The lawsuit claims R.C. Bigelow falsely and deceptively advertised certain tea products as 'Manufactured in the USA.' Bigelow denies the allegations. The parties agreed to settle to avoid further litigation.",
    "u": "https://claimwatch.org/settlements/chesapeake-health-care-pixel-settlement",
    "c": true
   },
@@ -413,9 +397,17 @@
   },
   {
    "n": "Family Dollar",
-   "d": "2027-11-12",
+   "d": "2027-06-17",
    "p": "See site",
    "w": "Family Dollar allegedly charged customers more than the listed price for products between 2023 and 2026. As part of the settlement, eligible customers can receive a $5 Family Dollar gift card.",
+   "u": "https://claimwatch.org/settlements/mvm-family-separation-settlement",
+   "c": true
+  },
+  {
+   "n": "MVM Family Separation",
+   "d": "2027-11-12",
+   "p": "See site",
+   "w": "Plaintiffs allege that MVM, Inc. was involved in actions related to the transportation, custody, supervision, and treatment of individuals separated from family members at or near the U.S.-Mexico border between March 7, ",
    "u": "https://claimwatch.org/settlements/providence-homeowners-association-housing-choice-voucher-settlement",
    "c": true
   }
