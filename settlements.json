@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T07:23:13+00:00",
- "scraped_count": 33,
+ "generated_at": "2026-12-30T16:37:32+00:00",
+ "scraped_count": 30,
  "items": [
   {
-   "n": "GoodRx Data Privacy",
+   "n": "Get new claim opportunities by email",
    "d": "2026-12-30",
    "p": "See site",
-   "w": "GoodRx is paying to resolve claims that it violated data privacy laws. The page does not specify the exact alleged conduct.",
+   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
    "u": "https://claimwatch.org/settlements/mariner-finance-restitution-settlement",
    "c": true
   },
@@ -38,7 +38,7 @@
    "d": "2027-01-05",
    "p": "See site",
    "w": "Plaintiffs allege that MultiCare and Dr. Jason Dreyer performed medically unnecessary or improper spine surgeries at MultiCare Deaconess and Valley hospitals in Spokane County between July 23, 2019 and March 10, 2021, ca",
-   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/california-mattress-pricing-settlement",
    "c": true
   },
   {
@@ -51,10 +51,10 @@
   },
   {
    "n": "SeatGeek Ticket Fee",
-   "d": "2027-01-06",
+   "d": "2027-01-05",
    "p": "See site",
    "w": "The lawsuit alleged that SeatGeek did not disclose the total cost of electronic tickets to events in Nevada, including all fees, before the tickets were selected for purchase, in violation of Nevada's Ticket Reseller Law",
-   "u": "https://claimwatch.org/settlements/wilcac-life-insurance-termination-settlement",
+   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
    "c": true
   },
   {
@@ -62,15 +62,15 @@
    "d": "2027-01-07",
    "p": "See site",
    "w": "The lawsuit alleged that the defendants terminated life insurance policies without complying with California Insurance Code sections 10113.71 and 10113.72, which require certain grace periods, lapse notices, and the righ",
-   "u": "https://claimwatch.org/settlements/bank-of-america-unused-vacation-settlement",
+   "u": "https://claimwatch.org/settlements/arcare-data-breach-settlement",
    "c": true
   },
   {
    "n": "City of New York Central Booking",
-   "d": "2027-01-07",
+   "d": "2027-01-08",
    "p": "See site",
    "w": "The City of New York was sued over the conditions in its Central Booking facilities. The lawsuits claimed detainees were held in unconstitutional conditions. The City agreed to pay up to $21.5 million into a settlement f",
-   "u": "https://claimwatch.org/settlements/arcare-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/lake-regional-health-system-data-privacy-settlement",
    "c": true
   },
   {
@@ -105,14 +105,6 @@
    "c": true
   },
   {
-   "n": "Hilton Grand Vacations MarBrisa Hotel Fees",
-   "d": "2027-01-21",
-   "p": "See site",
-   "w": "The lawsuit alleged that Defendants charged fees, including parking fees, that were not included in the advertised price of hotel rooms at MarBrisa Carlsbad. Defendants deny all allegations of wrongdoing. The parties set",
-   "u": "https://claimwatch.org/settlements/warrior-met-coal-data-breach-settlement",
-   "c": true
-  },
-  {
    "n": "7Tabz Product Liability",
    "d": "2027-01-22",
    "p": "Up to $185",
@@ -121,11 +113,19 @@
    "c": false
   },
   {
+   "n": "Hilton Grand Vacations MarBrisa Hotel Fees",
+   "d": "2027-01-22",
+   "p": "See site",
+   "w": "The lawsuit alleged that Defendants charged fees, including parking fees, that were not included in the advertised price of hotel rooms at MarBrisa Carlsbad. Defendants deny all allegations of wrongdoing. The parties set",
+   "u": "https://claimwatch.org/settlements/7tabz-failure-to-disclose-settlement",
+   "c": true
+  },
+  {
    "n": "7Tabz",
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit alleges 7Tabz Retail, LLC and 7Tabz Distribution, LLC sold 7Tabz brand products containing 7-hydroxymitragynine (7-OH) or mitragynine pseudoindoxyl without disclosing the risks of addiction, dependence, and w",
-   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
+   "u": "https://claimwatch.org/settlements/ansys-washington-job-posting-settlement",
    "c": true
   },
   {
@@ -133,7 +133,7 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
-   "u": "https://claimwatch.org/settlements/ceva-contract-logistics-pay-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
    "c": true
   },
   {
@@ -141,15 +141,7 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit claims that Ceva's Washington job postings did not disclose pay or benefits information in violation of Washington's Equal Pay and Opportunities Act. Ceva disputes the claims and says it violated no law, and ",
-   "u": "https://claimwatch.org/settlements/ansys-washington-job-posting-settlement",
-   "c": true
-  },
-  {
-   "n": "Los Angeles Education Corps Class Action and PAGA",
-   "d": "2027-01-29",
-   "p": "See site",
-   "w": "The page announces a class action and Private Attorneys General Act (PAGA) settlement involving Los Angeles Education Corps. It does not describe the specific allegations or why the defendant is paying. The settlement is",
-   "u": "https://claimwatch.org/settlements/meta-new-mexico-privacy-penalty",
+   "u": "https://claimwatch.org/settlements/cornwell-quality-tools-data-incident-settlement",
    "c": true
   },
   {
@@ -188,15 +180,7 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
-   "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
-   "c": true
-  },
-  {
-   "n": "SportsEdTV Video Privacy",
-   "d": "2027-02-08",
-   "p": "See site",
-   "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
-   "u": "https://claimwatch.org/settlements/designed-receivable-solutions-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
    "c": true
   },
   {
@@ -204,7 +188,7 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "Designed Receivable Solutions, Inc. detected suspicious activity on its network on or around January 22, 2024, during which personal information of U.S. residents may have been accessible. The company agreed to a $1.2 mi",
-   "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
    "c": true
   },
   {
@@ -215,19 +199,19 @@
    "u": "https://openclassactions.com/settlements/burke-visa-mastercard-atm-fees-settlement.php"
   },
   {
-   "n": "Bigelow Tea 'Manufactured in USA'",
+   "n": "SportsEdTV Video Privacy",
    "d": "2027-02-11",
    "p": "See site",
-   "w": "The lawsuit alleges that R.C. Bigelow falsely and deceptively advertised certain tea products as manufactured in the USA. Bigelow denies the allegations. The parties settled to avoid the costs and uncertainty of litigati",
-   "u": "https://claimwatch.org/settlements/dxp-enterprises-class-action-settlement",
+   "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
+   "u": "https://claimwatch.org/settlements/covenant-health-data-security-settlement",
    "c": true
   },
   {
-   "n": "DXP Enterprises",
+   "n": "Covenant Health Data Security",
    "d": "2027-02-11",
    "p": "See site",
-   "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
-   "u": "https://claimwatch.org/settlements/covenant-health-data-security-settlement",
+   "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
+   "u": "https://claimwatch.org/settlements/dxp-enterprises-class-action-settlement",
    "c": true
   },
   {
@@ -239,10 +223,10 @@
    "c": false
   },
   {
-   "n": "Covenant Health Data Security",
+   "n": "DXP Enterprises",
    "d": "2027-02-12",
    "p": "See site",
-   "w": "Covenant Health experienced unauthorized access to its IT environment on or around May 18, 2025, potentially compromising patients' personally identifiable information and private health information. Plaintiffs alleged C",
+   "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
    "u": "https://claimwatch.org/settlements/oceanfirst-bank-overdraft-fees-settlement",
    "c": true
   },
@@ -259,7 +243,7 @@
    "d": "2027-02-16",
    "p": "See site",
    "w": "The lawsuit claims Ashlynn Marketing Group sold Krave kratom and 7-OH products without disclosing that they are addictive, cause physical dependence, and produce opioid-like withdrawal. Ashlynn Marketing Group denies any",
-   "u": "https://claimwatch.org/settlements/aecon-washington-wage-disclosure-settlement",
+   "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
    "c": true
   },
   {
@@ -271,18 +255,18 @@
    "c": false
   },
   {
-   "n": "OS Restaurant Services",
-   "d": "2027-02-19",
-   "p": "See site",
-   "w": "OS Restaurant Services, LLC and other defendants are involved in a class and representative action. The page does not summarize the specific allegations or why they are paying. A settlement has been preliminarily approve",
-   "u": "https://claimwatch.org/settlements/vanilla-prepaid-gift-cards-california-settlement",
-   "c": true
-  },
-  {
    "n": "Vanilla Prepaid Gift Cards California",
    "d": "2027-02-20",
    "p": "See site",
    "w": "The page states that this is a class action settlement involving non-reloadable Vanilla Prepaid Gift Cards purchased or received in California between November 1, 2019 and September 30, 2024. The page does not describe t",
+   "u": "https://claimwatch.org/settlements/container-store-blind-accessibility-settlement",
+   "c": true
+  },
+  {
+   "n": "Container Store Blind Accessibility",
+   "d": "2027-02-20",
+   "p": "See site",
+   "w": "Plaintiffs allege that The Container Store maintained point-of-sale devices that were not accessible to blind individuals, violating California civil rights and consumer laws. The Container Store disputes the allegations",
    "u": "https://claimwatch.org/settlements/aramark-uniform-career-apparel-class-action-settlement",
    "c": true
   },
@@ -321,14 +305,6 @@
    "d": "2027-03-12",
    "p": "See site",
    "w": "State attorneys general allege that generic drug manufacturers unlawfully agreed to fix prices of numerous generic prescription drugs sold in the United States, causing consumers to pay artificially inflated prices. The ",
-   "u": "https://claimwatch.org/settlements/colibri-group-video-privacy-settlement",
-   "c": true
-  },
-  {
-   "n": "Colibri Group VPPA Tracking Pixel",
-   "d": "2027-03-12",
-   "p": "See site",
-   "w": "The lawsuit alleges Colibri Group violated the Video Privacy Protection Act by using third-party tracking pixels on websites operated by its affiliated companies—elitelearning.com, homeceuconnection.com, colibrirealestat",
    "u": "https://claimwatch.org/settlements/tofurky-4-6m-false-advertising-class-action-settlement",
    "c": true
   },
@@ -341,10 +317,10 @@
    "c": false
   },
   {
-   "n": "Turtle Island Foods Tofurky",
+   "n": "Colibri Group VPPA Tracking Pixel",
    "d": "2027-03-29",
    "p": "See site",
-   "w": "The page describes a class action settlement involving Tofurky brand products. The specific allegations are not stated on this page.",
+   "w": "The lawsuit alleges Colibri Group violated the Video Privacy Protection Act by using third-party tracking pixels on websites operated by its affiliated companies—elitelearning.com, homeceuconnection.com, colibrirealestat",
    "u": "https://claimwatch.org/settlements/bigelow-tea-new-york-class-action-settlement",
    "c": true
   },
