@@ -1,7 +1,15 @@
 {
- "generated_at": "2026-12-31T07:28:03+00:00",
- "scraped_count": 28,
+ "generated_at": "2026-12-31T16:49:25+00:00",
+ "scraped_count": 29,
  "items": [
+  {
+   "n": "Get new claim opportunities by email",
+   "d": "2026-12-31",
+   "p": "See site",
+   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
+   "u": "https://claimwatch.org/settlements/roseland-community-hospital-data-incident-settlement",
+   "c": true
+  },
   {
    "n": "Roseland Community Hospital Data Incident",
    "d": "2027-01-01",
@@ -30,6 +38,14 @@
    "d": "2027-01-05",
    "p": "See site",
    "w": "Plaintiffs allege that MultiCare and Dr. Jason Dreyer performed medically unnecessary or improper spine surgeries at MultiCare Deaconess and Valley hospitals in Spokane County between July 23, 2019 and March 10, 2021, ca",
+   "u": "https://claimwatch.org/settlements/california-mattress-pricing-settlement",
+   "c": true
+  },
+  {
+   "n": "California Mattress Pricing",
+   "d": "2027-01-05",
+   "p": "See site",
+   "w": "Puffy LLC allegedly advertised false or misleading discounts on mattresses sold on Puffy.com. The settlement resolves the lawsuit, and Puffy denies any liability or wrongdoing. Class members can receive $110 per qualifyi",
    "u": "https://claimwatch.org/settlements/seatgeek-ticket-fee-settlement-seatgeeknevadaclassaction",
    "c": true
   },
@@ -39,14 +55,6 @@
    "p": "See site",
    "w": "The lawsuit alleged that SeatGeek did not disclose the total cost of electronic tickets to events in Nevada, including all fees, before the tickets were selected for purchase, in violation of Nevada's Ticket Reseller Law",
    "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
-   "c": true
-  },
-  {
-   "n": "California Mattress Pricing",
-   "d": "2027-01-06",
-   "p": "See site",
-   "w": "Puffy LLC allegedly advertised false or misleading discounts on mattresses sold on Puffy.com. The settlement resolves the lawsuit, and Puffy denies any liability or wrongdoing. Class members can receive $110 per qualifyi",
-   "u": "https://claimwatch.org/settlements/wilcac-life-insurance-termination-settlement",
    "c": true
   },
   {
@@ -90,9 +98,17 @@
   },
   {
    "n": "Retina Consultants of America Web Tracking",
-   "d": "2027-01-18",
+   "d": "2027-01-17",
    "p": "See site",
    "w": "The Retina Entities allegedly used Meta Pixel, Google Analytics, Google Tag Manager, and other web tracking technologies on their websites and patient portals to transmit personally identifiable information and protected",
+   "u": "https://claimwatch.org/settlements/mosquito-squad-tcpa-settlement",
+   "c": true
+  },
+  {
+   "n": "Mosquito Squad TCPA",
+   "d": "2027-01-18",
+   "p": "See site",
+   "w": "Plaintiff alleged that Mosquito Squad of Fairfield and Westchester County placed unsolicited prerecorded voice messages to telemarket its services, violating the Telephone Consumer Protection Act. Mosquito Squad denies a",
    "u": "https://claimwatch.org/settlements/mid-michigan-medical-billing-service-data-breach-settlement",
    "c": true
   },
@@ -117,15 +133,7 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit alleges 7Tabz Retail, LLC and 7Tabz Distribution, LLC sold 7Tabz brand products containing 7-hydroxymitragynine (7-OH) or mitragynine pseudoindoxyl without disclosing the risks of addiction, dependence, and w",
-   "u": "https://claimwatch.org/settlements/ceva-contract-logistics-pay-disclosure-settlement",
-   "c": true
-  },
-  {
-   "n": "Ceva Contract Logistics Pay Disclosure",
-   "d": "2027-01-25",
-   "p": "See site",
-   "w": "The lawsuit claims that Ceva's Washington job postings did not disclose pay or benefits information in violation of Washington's Equal Pay and Opportunities Act. Ceva disputes the claims and says it violated no law, and ",
-   "u": "https://claimwatch.org/settlements/gateway-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
    "c": true
   },
   {
@@ -133,7 +141,15 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
-   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
+   "u": "https://claimwatch.org/settlements/ceva-contract-logistics-pay-disclosure-settlement",
+   "c": true
+  },
+  {
+   "n": "Ceva Contract Logistics Pay Disclosure",
+   "d": "2027-01-26",
+   "p": "See site",
+   "w": "The lawsuit claims that Ceva's Washington job postings did not disclose pay or benefits information in violation of Washington's Equal Pay and Opportunities Act. Ceva disputes the claims and says it violated no law, and ",
+   "u": "https://claimwatch.org/settlements/doctors-imaging-group-data-breach-settlement",
    "c": true
   },
   {
@@ -153,14 +169,6 @@
    "c": true
   },
   {
-   "n": "Gunton Corporation Unwanted Calls and Texts",
-   "d": "2027-02-06",
-   "p": "See site",
-   "w": "Gunton Corporation allegedly made prerecorded calls or sent text messages to consumers without consent between October 24, 2021 and October 7, 2026. The class action settlement provides payments to eligible recipients.",
-   "u": "https://claimwatch.org/settlements/enersain-beltran-v-the-roof-masters-inc-settlement",
-   "c": true
-  },
-  {
    "n": "Bigelow Tea \"Made in the USA\"",
    "d": "2027-02-08",
    "p": "$0.50 per box, up to $10 without a receipt",
@@ -168,11 +176,11 @@
    "u": "https://openclassactions.com/settlements/false-advertising/bigelow-tea-made-in-usa-class-action-settlement.php"
   },
   {
-   "n": "The Roof Masters",
+   "n": "Gunton Corporation Unwanted Calls and Texts",
    "d": "2027-02-08",
    "p": "See site",
-   "w": "The page does not state the alleged conduct or the settlement terms. It indicates the parties have reached a class action settlement in California Superior Court.",
-   "u": "https://claimwatch.org/settlements/sportsedtv-video-privacy-settlement",
+   "w": "Gunton Corporation allegedly made prerecorded calls or sent text messages to consumers without consent between October 24, 2021 and October 7, 2026. The class action settlement provides payments to eligible recipients.",
+   "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
    "c": true
   },
   {
@@ -180,7 +188,7 @@
    "d": "2027-02-08",
    "p": "See site",
    "w": "SportsEdTV allegedly disclosed customers' personally identifiable information, including video viewing information, to third parties without consent, in violation of the Video Privacy Protection Act and California law. S",
-   "u": "https://claimwatch.org/settlements/bigelow-tea-manufactured-in-usa-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/designed-receivable-solutions-data-incident-settlement",
    "c": true
   },
   {
@@ -211,14 +219,22 @@
    "d": "2027-02-12",
    "p": "See site",
    "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
-   "u": "https://claimwatch.org/settlements/krave-kratom-settlement",
+   "u": "https://claimwatch.org/settlements/oceanfirst-bank-overdraft-fees-settlement",
    "c": true
   },
   {
    "n": "OceanFirst Bank Overdraft Fees",
-   "d": "2027-02-16",
+   "d": "2027-02-12",
    "p": "See site",
    "w": "The settlement resolves claims that OceanFirst Bank charged overdraft fees to certain checking account holders.",
+   "u": "https://claimwatch.org/settlements/krave-kratom-settlement",
+   "c": true
+  },
+  {
+   "n": "Krave Kratom",
+   "d": "2027-02-16",
+   "p": "See site",
+   "w": "The lawsuit claims Ashlynn Marketing Group sold Krave kratom and 7-OH products without disclosing that they are addictive, cause physical dependence, and produce opioid-like withdrawal. Ashlynn Marketing Group denies any",
    "u": "https://claimwatch.org/settlements/aecon-washington-wage-disclosure-settlement",
    "c": true
   },
@@ -248,10 +264,10 @@
   },
   {
    "n": "Aramark Uniform & Career Apparel",
-   "d": "2027-02-24",
+   "d": "2027-02-23",
    "p": "See site",
    "w": "The page does not state what the defendant allegedly did.",
-   "u": "https://claimwatch.org/settlements/whsq-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/berry-bros-data-breach-settlement",
    "c": true
   },
   {
@@ -293,6 +309,14 @@
    "c": true
   },
   {
+   "n": "Turtle Island Foods Tofurky",
+   "d": "2027-03-16",
+   "p": "See site",
+   "w": "The page describes a class action settlement involving Tofurky brand products. The specific allegations are not stated on this page.",
+   "u": "https://claimwatch.org/settlements/crestwyn-behavioral-health-data-breach-settlement",
+   "c": true
+  },
+  {
    "n": "Bigelow Tea $2.5 Million New York “Manufactured in the USA”",
    "d": "2027-03-29",
    "p": "$0.50 a box",
@@ -301,26 +325,10 @@
    "c": false
   },
   {
-   "n": "Turtle Island Foods Tofurky",
-   "d": "2027-03-29",
-   "p": "See site",
-   "w": "The page describes a class action settlement involving Tofurky brand products. The specific allegations are not stated on this page.",
-   "u": "https://claimwatch.org/settlements/bigelow-tea-new-york-class-action-settlement",
-   "c": true
-  },
-  {
    "n": "Bigelow Tea New York",
-   "d": "2027-04-14",
-   "p": "See site",
-   "w": "The lawsuit claims R.C. Bigelow falsely and deceptively advertised certain tea products as 'Manufactured in the USA.' Bigelow denies the allegations. The parties agreed to settle to avoid further litigation.",
-   "u": "https://claimwatch.org/settlements/chesapeake-health-care-pixel-settlement",
-   "c": true
-  },
-  {
-   "n": "Chesapeake Health Care Pixel",
    "d": "2027-05-03",
    "p": "See site",
-   "w": "Chesapeake Health Care allegedly used third-party digital tracking pixels on its web pages, which the plaintiff claims violated certain privacy laws. Chesapeake Health Care denies it did anything wrong, and no court has ",
+   "w": "The lawsuit claims R.C. Bigelow falsely and deceptively advertised certain tea products as 'Manufactured in the USA.' Bigelow denies the allegations. The parties agreed to settle to avoid further litigation.",
    "u": "https://claimwatch.org/settlements/natera-testing-class-action-settlement",
    "c": true
   },
@@ -345,14 +353,14 @@
    "d": "2027-05-31",
    "p": "See site",
    "w": "Natera is settling a class action over charges for noninvasive prenatal testing and genetic carrier screening. The page does not describe the specific allegations or whether Natera admits fault.",
-   "u": "https://claimwatch.org/settlements/family-dollar-40-million-deceptive-pricing-settlement",
+   "u": "https://claimwatch.org/settlements/family-dollar-class-action-settlement",
    "c": true
   },
   {
-   "n": "Family Dollar",
+   "n": "Family Dollar Listed Prices",
    "d": "2027-06-17",
    "p": "See site",
-   "w": "Family Dollar allegedly sometimes charged customers more than the listed price for products between 2023 and 2026. The settlement provides eligible customers with a $5 gift card.",
+   "w": "The page indicates a settlement with the FTC over Family Dollar's listed prices, but the provided text does not explain the specific alleged conduct or why payments are being made. Eligible customers may receive a $5 gif",
    "u": "https://claimwatch.org/settlements/mvm-family-separation-settlement",
    "c": true
   },
