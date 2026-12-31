@@ -1,15 +1,7 @@
 {
- "generated_at": "2026-12-30T22:32:45+00:00",
- "scraped_count": 29,
+ "generated_at": "2026-12-31T07:28:03+00:00",
+ "scraped_count": 28,
  "items": [
-  {
-   "n": "Get new claim opportunities by email",
-   "d": "2026-12-30",
-   "p": "See site",
-   "w": "Free alerts for new settlements and deadlines. Unsubscribe anytime.",
-   "u": "https://claimwatch.org/settlements/mariner-finance-restitution-settlement",
-   "c": true
-  },
   {
    "n": "Roseland Community Hospital Data Incident",
    "d": "2027-01-01",
@@ -38,22 +30,22 @@
    "d": "2027-01-05",
    "p": "See site",
    "w": "Plaintiffs allege that MultiCare and Dr. Jason Dreyer performed medically unnecessary or improper spine surgeries at MultiCare Deaconess and Valley hospitals in Spokane County between July 23, 2019 and March 10, 2021, ca",
-   "u": "https://claimwatch.org/settlements/california-mattress-pricing-settlement",
-   "c": true
-  },
-  {
-   "n": "California Mattress Pricing",
-   "d": "2027-01-05",
-   "p": "See site",
-   "w": "Puffy LLC allegedly advertised false or misleading discounts on mattresses sold on Puffy.com. The settlement resolves the lawsuit, and Puffy denies any liability or wrongdoing. Class members can receive $110 per qualifyi",
-   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
+   "u": "https://claimwatch.org/settlements/seatgeek-ticket-fee-settlement-seatgeeknevadaclassaction",
    "c": true
   },
   {
    "n": "SeatGeek Ticket Fee",
-   "d": "2027-01-06",
+   "d": "2027-01-05",
    "p": "See site",
    "w": "The lawsuit alleged that SeatGeek did not disclose the total cost of electronic tickets to events in Nevada, including all fees, before the tickets were selected for purchase, in violation of Nevada's Ticket Reseller Law",
+   "u": "https://claimwatch.org/settlements/spencer-v-trane-u-s-inc-et-al-class-action-settlement",
+   "c": true
+  },
+  {
+   "n": "California Mattress Pricing",
+   "d": "2027-01-06",
+   "p": "See site",
+   "w": "Puffy LLC allegedly advertised false or misleading discounts on mattresses sold on Puffy.com. The settlement resolves the lawsuit, and Puffy denies any liability or wrongdoing. Class members can receive $110 per qualifyi",
    "u": "https://claimwatch.org/settlements/wilcac-life-insurance-termination-settlement",
    "c": true
   },
@@ -62,7 +54,7 @@
    "d": "2027-01-07",
    "p": "See site",
    "w": "The lawsuit alleged that the defendants terminated life insurance policies without complying with California Insurance Code sections 10113.71 and 10113.72, which require certain grace periods, lapse notices, and the righ",
-   "u": "https://claimwatch.org/settlements/arcare-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/city-of-new-york-central-booking-settlement",
    "c": true
   },
   {
@@ -109,7 +101,7 @@
    "d": "2027-01-21",
    "p": "See site",
    "w": "The lawsuit alleged that Defendants charged fees, including parking fees, that were not included in the advertised price of hotel rooms at MarBrisa Carlsbad. Defendants deny all allegations of wrongdoing. The parties set",
-   "u": "https://claimwatch.org/settlements/warrior-met-coal-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/columbia-university-data-breach-settlement",
    "c": true
   },
   {
@@ -125,7 +117,7 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit alleges 7Tabz Retail, LLC and 7Tabz Distribution, LLC sold 7Tabz brand products containing 7-hydroxymitragynine (7-OH) or mitragynine pseudoindoxyl without disclosing the risks of addiction, dependence, and w",
-   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
+   "u": "https://claimwatch.org/settlements/ceva-contract-logistics-pay-disclosure-settlement",
    "c": true
   },
   {
@@ -133,23 +125,23 @@
    "d": "2027-01-25",
    "p": "See site",
    "w": "The lawsuit claims that Ceva's Washington job postings did not disclose pay or benefits information in violation of Washington's Equal Pay and Opportunities Act. Ceva disputes the claims and says it violated no law, and ",
-   "u": "https://claimwatch.org/settlements/cornwell-quality-tools-data-incident-settlement",
+   "u": "https://claimwatch.org/settlements/gateway-data-incident-settlement",
    "c": true
   },
   {
    "n": "Gateway Data Incident",
-   "d": "2027-01-26",
+   "d": "2027-01-25",
    "p": "See site",
    "w": "Gateway Community Services, Inc. experienced a targeted cyberattack in April 2025 that accessed files containing private information such as names, addresses, Social Security numbers, dates of birth, driver's license or ",
-   "u": "https://claimwatch.org/settlements/doctors-imaging-group-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/con-edison-flaggers-settlement",
    "c": true
   },
   {
    "n": "VNA of Texas Data Incident",
-   "d": "2027-02-01",
+   "d": "2027-02-02",
    "p": "See site",
    "w": "VNA of Texas experienced a data incident on or around July 17, 2025. A proposed class action settlement has been reached to resolve legal claims arising from that incident. If the Court grants final approval, eligible cl",
-   "u": "https://claimwatch.org/settlements/johnson-controls-data-breach-settlement",
+   "u": "https://claimwatch.org/settlements/methodist-home-care-data-breach-settlement",
    "c": true
   },
   {
@@ -219,23 +211,15 @@
    "d": "2027-02-12",
    "p": "See site",
    "w": "The page does not state the specific allegations against DXP Enterprises, Inc. It states that a class and representative action settlement has received preliminary approval.",
-   "u": "https://claimwatch.org/settlements/oceanfirst-bank-overdraft-fees-settlement",
-   "c": true
-  },
-  {
-   "n": "OceanFirst Bank Overdraft Fees",
-   "d": "2027-02-12",
-   "p": "See site",
-   "w": "The settlement resolves claims that OceanFirst Bank charged overdraft fees to certain checking account holders.",
    "u": "https://claimwatch.org/settlements/krave-kratom-settlement",
    "c": true
   },
   {
-   "n": "Krave Kratom",
+   "n": "OceanFirst Bank Overdraft Fees",
    "d": "2027-02-16",
    "p": "See site",
-   "w": "The lawsuit claims Ashlynn Marketing Group sold Krave kratom and 7-OH products without disclosing that they are addictive, cause physical dependence, and produce opioid-like withdrawal. Ashlynn Marketing Group denies any",
-   "u": "https://claimwatch.org/settlements/s-v-d-p-management-data-breach-settlement",
+   "w": "The settlement resolves claims that OceanFirst Bank charged overdraft fees to certain checking account holders.",
+   "u": "https://claimwatch.org/settlements/aecon-washington-wage-disclosure-settlement",
    "c": true
   },
   {
@@ -297,6 +281,14 @@
    "d": "2027-03-12",
    "p": "See site",
    "w": "State attorneys general allege that generic drug manufacturers unlawfully agreed to fix prices of numerous generic prescription drugs sold in the United States, causing consumers to pay artificially inflated prices. The ",
+   "u": "https://claimwatch.org/settlements/colibri-group-video-privacy-settlement",
+   "c": true
+  },
+  {
+   "n": "Colibri Group VPPA Tracking Pixel",
+   "d": "2027-03-12",
+   "p": "See site",
+   "w": "The lawsuit alleges Colibri Group violated the Video Privacy Protection Act by using third-party tracking pixels on websites operated by its affiliated companies—elitelearning.com, homeceuconnection.com, colibrirealestat",
    "u": "https://claimwatch.org/settlements/tofurky-4-6m-false-advertising-class-action-settlement",
    "c": true
   },
@@ -309,10 +301,10 @@
    "c": false
   },
   {
-   "n": "Colibri Group VPPA Tracking Pixel",
+   "n": "Turtle Island Foods Tofurky",
    "d": "2027-03-29",
    "p": "See site",
-   "w": "The lawsuit alleges Colibri Group violated the Video Privacy Protection Act by using third-party tracking pixels on websites operated by its affiliated companies—elitelearning.com, homeceuconnection.com, colibrirealestat",
+   "w": "The page describes a class action settlement involving Tofurky brand products. The specific allegations are not stated on this page.",
    "u": "https://claimwatch.org/settlements/bigelow-tea-new-york-class-action-settlement",
    "c": true
   },
